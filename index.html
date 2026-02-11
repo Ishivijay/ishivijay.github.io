@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Ishi Vijay - AI/ML Engineer & Master's Student in Autonomy Technologies. Building intelligent systems in healthcare, automotive, and pharma.">
+    <meta name="description" content="Ishi Vijay - AI/ML Engineer & Master's Student in Autonomy Technologies at FAU Erlangen. Building intelligent systems in healthcare, automotive, and pharma.">
     <title>Ishi Vijay - AI/ML Engineer</title>
     <link rel="stylesheet" href="style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -31,6 +31,7 @@
     <main>
         <!-- Hero Section -->
         <section id="home" class="hero-section">
+            <canvas id="neural-canvas"></canvas>
             <div class="container">
                 <div class="hero-content">
                     <div class="hero-badge">
@@ -38,7 +39,7 @@
                         <span>Available for opportunities</span>
                     </div>
                     <h1 class="hero-title">Ishi Vijayvergiya</h1>
-                    <p class="hero-subtitle">AI/ML Engineer · Master's Student in Autonomy Technologies</p>
+                    <p class="hero-subtitle">AI/ML Engineer · Master's Student in Autonomy Technologies at FAU Erlangen</p>
                     <p class="hero-description">
                         Building intelligent systems that learn, adapt, and transform. 
                         Specializing in recommendation systems, LLM applications, and computer vision 
@@ -131,6 +132,17 @@
                                     Fraunhofer IIS, Erlangen
                                 </p>
                                 <p>Designed neural-network tools for video-codec evaluation, reducing manual evaluation time by 80%. Conducted analysis of cutting-edge quality metrics.</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-date">Aug 2024 – Oct 2024</div>
+                            <div class="timeline-content">
+                                <h4>Working Student</h4>
+                                <p class="company">
+                                    <i data-lucide="activity" class="company-icon"></i>
+                                    Surgical Planning and Robotic Cognition Lab, Erlangen
+                                </p>
+                                <p>Produced 500+ high-fidelity 3D anatomical meshes for surgical planning research with fully automated generation pipeline. Created end-to-end data preprocessing system with automated labeling and segmentation.</p>
                             </div>
                         </div>
                         <div class="timeline-item">
@@ -470,6 +482,173 @@
                 }
             });
         });
+
+        // Neural Network Animation
+        const canvas = document.getElementById('neural-canvas');
+        const ctx = canvas.getContext('2d');
+        let mouseX = 0;
+        let mouseY = 0;
+        let nodes = [];
+        let connections = [];
+        let animationFrame;
+
+        // Create neural network nodes
+        function createNodes() {
+            nodes = [];
+            const clusters = 3; // Number of neural network clusters
+            const clusterSpacing = canvas.width / (clusters + 1);
+            
+            // Create multiple clusters across the width
+            for (let c = 0; c < clusters; c++) {
+                const centerX = clusterSpacing * (c + 1);
+                const centerY = canvas.height * (0.3 + Math.random() * 0.4);
+                
+                // Create central node for this cluster
+                nodes.push({
+                    x: centerX,
+                    y: centerY,
+                    radius: 25 + Math.random() * 10,
+                    color: ['#dbeafe', '#f3e8ff', '#ccfbf1'][c % 3],
+                    pulsing: true,
+                    baseX: centerX,
+                    baseY: centerY
+                });
+
+                // Create surrounding nodes for this cluster
+                const nodeCount = 8 + Math.floor(Math.random() * 6);
+                for (let i = 0; i < nodeCount; i++) {
+                    const angle = (i / nodeCount) * Math.PI * 2 + Math.random() * 0.5;
+                    const distance = 80 + Math.random() * 100;
+                    const x = centerX + Math.cos(angle) * distance;
+                    const y = centerY + Math.sin(angle) * distance;
+                    const color = ['#ffe4e6', '#f3e8ff', '#dbeafe', '#ccfbf1', '#dcfce7', '#fef9c3'][Math.floor(Math.random() * 6)];
+                    nodes.push({
+                        x: x,
+                        y: y,
+                        radius: 8 + Math.random() * 6,
+                        color: color,
+                        baseX: x,
+                        baseY: y
+                    });
+                }
+            }
+
+            // Create connections
+            connections = [];
+            for (let i = 0; i < nodes.length; i++) {
+                for (let j = i + 1; j < nodes.length; j++) {
+                    const dist = Math.sqrt(
+                        Math.pow(nodes[i].x - nodes[j].x, 2) +
+                        Math.pow(nodes[i].y - nodes[j].y, 2)
+                    );
+                    if (dist < 200) {
+                        connections.push({
+                            from: i,
+                            to: j,
+                            baseOpacity: 0.1 + Math.random() * 0.2
+                        });
+                    }
+                }
+            }
+        }
+
+        // Animation loop
+        function animate() {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            
+            // Update node positions based on mouse
+            nodes.forEach((node, index) => {
+                const dx = mouseX - node.x;
+                const dy = mouseY - node.y;
+                const dist = Math.sqrt(dx * dx + dy * dy);
+                const maxDist = 180;
+                
+                if (dist < maxDist) {
+                    const force = (maxDist - dist) / maxDist;
+                    node.x = node.baseX - dx * force * 0.25;
+                    node.y = node.baseY - dy * force * 0.25;
+                } else {
+                    node.x += (node.baseX - node.x) * 0.05;
+                    node.y += (node.baseY - node.y) * 0.05;
+                }
+            });
+            
+            // Draw connections
+            connections.forEach(conn => {
+                const fromNode = nodes[conn.from];
+                const toNode = nodes[conn.to];
+                
+                // Calculate distance to mouse for dynamic opacity
+                const midX = (fromNode.x + toNode.x) / 2;
+                const midY = (fromNode.y + toNode.y) / 2;
+                const distToMouse = Math.sqrt(
+                    Math.pow(mouseX - midX, 2) +
+                    Math.pow(mouseY - midY, 2)
+                );
+                
+                let opacity = conn.baseOpacity;
+                if (distToMouse < 150) {
+                    opacity = Math.min(0.8, opacity + (150 - distToMouse) / 150 * 0.5);
+                }
+                
+                ctx.beginPath();
+                ctx.moveTo(fromNode.x, fromNode.y);
+                ctx.lineTo(toNode.x, toNode.y);
+                ctx.strokeStyle = `rgba(99, 102, 241, ${opacity})`;
+                ctx.lineWidth = 1.5;
+                ctx.stroke();
+            });
+
+            // Draw nodes
+            nodes.forEach((node, index) => {
+                const time = Date.now() / 800;
+                const pulse = Math.sin(time + index * 0.5) * 0.2 + 1;
+                const radius = node.radius * pulse;
+                
+                // Draw glow effect
+                const glowGradient = ctx.createRadialGradient(
+                    node.x, node.y, 0,
+                    node.x, node.y, radius * 2.5
+                );
+                glowGradient.addColorStop(0, node.color);
+                glowGradient.addColorStop(0.5, node.color + '80');
+                glowGradient.addColorStop(1, 'rgba(255, 255, 255, 0)');
+                
+                ctx.beginPath();
+                ctx.arc(node.x, node.y, radius * 2.5, 0, Math.PI * 2);
+                ctx.fillStyle = glowGradient;
+                ctx.fill();
+                
+                // Draw node
+                ctx.beginPath();
+                ctx.arc(node.x, node.y, radius, 0, Math.PI * 2);
+                ctx.fillStyle = node.color;
+                ctx.fill();
+            });
+
+            animationFrame = requestAnimationFrame(animate);
+        }
+
+        // Mouse move handler
+        document.addEventListener('mousemove', (e) => {
+            const rect = canvas.getBoundingClientRect();
+            mouseX = e.clientX - rect.left;
+            mouseY = e.clientY - rect.top;
+        });
+
+        // Handle resize
+        function resizeCanvas() {
+            const heroSection = document.querySelector('.hero-section');
+            canvas.width = heroSection.offsetWidth;
+            canvas.height = heroSection.offsetHeight;
+            createNodes();
+        }
+        
+        window.addEventListener('resize', resizeCanvas);
+
+        // Initialize
+        resizeCanvas();
+        animate();
     </script>
 </body>
 </html>
