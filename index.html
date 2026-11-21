@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Ishi Vijayvergiya — AI Engineer at Siemens Healthineers in Erlangen. 5+ years building AI/ML across healthcare, automotive and pharma; research in monocular depth estimation for prosthetics.">
     <title>Ishi Vijayvergiya · AI Engineer</title>
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='46' fill='%23F6C9D8'/><text x='50' y='68' font-size='56' text-anchor='middle' font-family='Georgia' font-style='italic' fill='%232B2340'>i</text></svg>">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='46' fill='%23E8DCD7'/><text x='50' y='68' font-size='56' text-anchor='middle' font-family='Georgia' font-style='italic' fill='%232D3136'>i</text></svg>">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..700,50;1,9..144,300..700,50&family=Outfit:wght@300;400;500;600&family=Caveat:wght@500;700&display=swap" rel="stylesheet">
@@ -21,6 +21,7 @@
             <a href="#work">Work</a>
             <a href="#research">Research</a>
             <a href="#projects">Projects</a>
+            <a href="#skills">Skills</a>
             <a href="#playground">Playground</a>
             <a href="#about">About</a>
             <a href="#connect">Connect</a>
@@ -38,65 +39,57 @@
             <p class="intro-sub">5+ years across healthcare, automotive and pharma · currently at <b>Siemens Healthineers</b></p>
 
             <figure class="room reveal">
-                <div class="scene-wrap" data-season="spring">
-                    <svg class="scene" viewBox="0 0 1000 560" role="img" aria-label="Ishi's illustrated room: a window onto a small town with a passing train, a cat on the windowsill, a desk with a laptop, lamp, mug and books, and a portrait on the wall. The view outside changes with the selected season.">
+                <div class="scene-wrap" data-view="rgb">
+                    <svg class="scene" data-z="4" data-seg="wall" viewBox="0 0 1000 560" role="img" aria-label="Ishi's illustrated room: a window onto a small town with a passing train, a cat on the windowsill, a desk with a monitor playing an anime, a laptop, a rubber plant, titled books, lamp, mug and books, and a portrait on the wall. It can be viewed as a depth map or a segmentation map.">
                         <defs>
                             <linearGradient id="skyg" x1="0" y1="0" x2="0" y2="1">
                                 <stop offset="0" class="sky1"/><stop offset=".55" class="sky2"/><stop offset="1" class="sky3"/>
                             </linearGradient>
-                            <radialGradient id="lampglow"><stop offset="0" stop-color="#FFE7A8" stop-opacity=".85"/><stop offset="1" stop-color="#FFE7A8" stop-opacity="0"/></radialGradient>
-                            <radialGradient id="sunglow"><stop offset="0" stop-color="#FFF6DA" stop-opacity=".9"/><stop offset="1" stop-color="#FFF6DA" stop-opacity="0"/></radialGradient>
+                            <radialGradient id="lampglow"><stop offset="0" stop-color="#F3E2B4" stop-opacity=".85"/><stop offset="1" stop-color="#F3E2B4" stop-opacity="0"/></radialGradient>
+                            <radialGradient id="sunglow"><stop offset="0" stop-color="#FAF3DF" stop-opacity=".9"/><stop offset="1" stop-color="#FAF3DF" stop-opacity="0"/></radialGradient>
                             <clipPath id="win"><rect x="307" y="47" width="386" height="276"/></clipPath>
+                            <clipPath id="mon"><rect x="320" y="214" width="158" height="96" rx="2"/></clipPath>
+                            <linearGradient id="monsky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9AC5E4"/><stop offset="1" stop-color="#F4EEEB"/></linearGradient>
                             <clipPath id="screen"><rect x="436" y="304" width="128" height="84" rx="3"/></clipPath>
-                            <g id="sakura"><g fill="#F7C9D8"><circle cx="0" cy="-5" r="4.2"/><circle cx="4.8" cy="-1.6" r="4.2"/><circle cx="3" cy="4" r="4.2"/><circle cx="-3" cy="4" r="4.2"/><circle cx="-4.8" cy="-1.6" r="4.2"/></g><circle r="2" fill="#E58AA8"/></g>
+                            <g id="sakura"><g style="fill: var(--petal, #E9DCD7)"><circle cx="0" cy="-5" r="4.2"/><circle cx="4.8" cy="-1.6" r="4.2"/><circle cx="3" cy="4" r="4.2"/><circle cx="-3" cy="4" r="4.2"/><circle cx="-4.8" cy="-1.6" r="4.2"/></g><circle r="2" style="fill: var(--pcore, #C9AFA6)"/></g>
                             <path id="maple" d="M0 -9 L2 -4 L7 -6 L5 -1 L9 1 L4 2 L5 7 L0 4 L-5 7 L-4 2 L-9 1 L-5 -1 L-7 -6 L-2 -4Z"/>
                         </defs>
                         <rect width="1000" height="560" class="wall"/>
-                        <rect y="470" width="1000" height="90" class="floor"/>
-                        <ellipse cx="500" cy="522" rx="300" ry="28" class="rug"/>
-                        <ellipse cx="500" cy="522" rx="250" ry="20" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="3" stroke-dasharray="10 8"/>
+                        <rect y="470" width="1000" height="90" class="floor" data-z="1" data-seg="floor"/>
+                        <ellipse cx="500" cy="522" rx="300" ry="28" class="rug" data-z="1" data-seg="floor"/>
+                        <ellipse cx="500" cy="522" rx="250" ry="20" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="3" stroke-dasharray="10 8" data-z="1" data-seg="floor"/>
 
-                        <g clip-path="url(#win)">
+                        <g clip-path="url(#win)" data-z="8" data-seg="sky">
                             <g class="layer" data-depth="-14">
                                 <rect x="270" y="10" width="460" height="350" fill="url(#skyg)"/>
                                 <g class="rstars"><circle cx="340" cy="80" r="1.6"/><circle cx="420" cy="62" r="1.2"/><circle cx="470" cy="110" r="1.8"/><circle cx="540" cy="72" r="1.3"/><circle cx="660" cy="95" r="1.5"/><circle cx="395" cy="140" r="1"/></g>
                                 <circle cx="590" cy="150" r="70" fill="url(#sunglow)" class="sunglow"/>
                                 <circle cx="590" cy="150" r="28" class="rsun"/>
                                 <g class="rcloud"><circle cx="350" cy="110" r="16"/><circle cx="372" cy="102" r="20"/><circle cx="396" cy="112" r="14"/><rect x="340" y="110" width="66" height="16" rx="8"/></g>
-                                <path class="fuji" d="M400 262 L480 196 Q500 182 520 196 L600 262Z"/>
-                                <path class="fuji-cap" d="M466 208 L480 196 Q500 182 520 196 L534 208 Q526 204 518 212 Q509 205 500 213 Q491 205 482 212 Q474 204 466 208Z"/>
-                                <path class="hill-far" d="M270 262 Q330 230 390 250 T510 244 T620 248 T730 236 V360 H270Z"/>
-                                <g class="rtown">
+                                <path class="fuji" data-z="7" data-seg="terrain" d="M400 262 L480 196 Q500 182 520 196 L600 262Z"/>
+                                <path class="fuji-cap" data-z="7" data-seg="terrain" d="M466 208 L480 196 Q500 182 520 196 L534 208 Q526 204 518 212 Q509 205 500 213 Q491 205 482 212 Q474 204 466 208Z"/>
+                                <path class="hill-far" data-z="7" data-seg="terrain" d="M270 262 Q330 230 390 250 T510 244 T620 248 T730 236 V360 H270Z"/>
+                                <g class="rtown" data-z="6" data-seg="building">
                                     <rect x="330" y="236" width="22" height="50"/><rect x="356" y="250" width="16" height="36"/><rect x="392" y="226" width="26" height="60"/>
                                     <rect x="560" y="240" width="20" height="46"/><rect x="584" y="228" width="28" height="58"/><rect x="640" y="246" width="18" height="40"/>
-                                    <g class="roofsnow"><rect x="330" y="233" width="22" height="4" rx="2"/><rect x="392" y="223" width="26" height="4" rx="2"/><rect x="584" y="225" width="28" height="4" rx="2"/><rect x="640" y="243" width="18" height="4" rx="2"/></g>
                                     <g class="lit"><rect x="336" y="244" width="4" height="5"/><rect x="398" y="234" width="4" height="5"/><rect x="408" y="250" width="4" height="5"/><rect x="590" y="236" width="4" height="5"/><rect x="600" y="252" width="4" height="5"/><rect x="645" y="256" width="4" height="5"/></g>
                                 </g>
-                                <g class="rtrain">
+                                <g class="rtrain" data-z="6" data-seg="vehicle">
                                     <rect x="0" y="270" width="96" height="22" rx="6" class="car"/><rect x="100" y="270" width="96" height="22" rx="6" class="car"/>
                                     <rect x="0" y="283" width="196" height="3" class="stripe"/>
                                     <g class="twin"><rect x="10" y="274" width="12" height="7" rx="1.5"/><rect x="28" y="274" width="12" height="7" rx="1.5"/><rect x="46" y="274" width="12" height="7" rx="1.5"/><rect x="64" y="274" width="12" height="7" rx="1.5"/><rect x="110" y="274" width="12" height="7" rx="1.5"/><rect x="128" y="274" width="12" height="7" rx="1.5"/><rect x="146" y="274" width="12" height="7" rx="1.5"/><rect x="164" y="274" width="12" height="7" rx="1.5"/></g>
                                 </g>
-                                <rect x="270" y="292" width="460" height="3" class="track"/>
-                                <path class="hill-near" d="M270 300 Q360 288 450 302 T640 296 T730 300 V360 H270Z"/>
-                                <g class="branch">
+                                <rect x="270" y="292" width="460" height="3" class="track" data-z="6" data-seg="terrain"/>
+                                <path class="hill-near" data-z="6" data-seg="terrain" d="M270 300 Q360 288 450 302 T640 296 T730 300 V360 H270Z"/>
+                                <g class="branch" data-z="5" data-seg="plant">
                                     <path d="M735 40 Q660 70 610 70 Q585 72 560 92" fill="none" stroke-width="7" stroke-linecap="round"/>
                                     <path d="M650 64 Q640 92 612 108" fill="none" stroke-width="4" stroke-linecap="round"/>
-                                    <g class="f-spring">
+                                    <g class="blossom">
                                         <use href="#sakura" x="560" y="92"/><use href="#sakura" x="578" y="80"/><use href="#sakura" x="600" y="72"/><use href="#sakura" x="612" y="108"/><use href="#sakura" x="630" y="94"/>
                                         <use href="#sakura" x="644" y="64"/><use href="#sakura" x="668" y="58"/><use href="#sakura" x="692" y="50"/><use href="#sakura" x="714" y="44"/>
                                     </g>
-                                    <g class="f-summer">
-                                        <ellipse cx="566" cy="88" rx="16" ry="10"/><ellipse cx="596" cy="72" rx="18" ry="11"/><ellipse cx="616" cy="104" rx="16" ry="10"/><ellipse cx="640" cy="64" rx="18" ry="11"/>
-                                        <ellipse cx="670" cy="56" rx="18" ry="11"/><ellipse cx="700" cy="48" rx="18" ry="11"/><ellipse cx="626" cy="88" rx="12" ry="8"/>
-                                    </g>
-                                    <g class="f-fall">
-                                        <use href="#maple" x="562" y="92"/><use href="#maple" x="584" y="80"/><use href="#maple" x="604" y="72"/><use href="#maple" x="614" y="106"/>
-                                        <use href="#maple" x="642" y="64"/><use href="#maple" x="670" y="58"/><use href="#maple" x="696" y="50"/><use href="#maple" x="630" y="90"/>
-                                    </g>
-                                    <g class="f-winter"><path d="M600 66 Q616 62 630 66 M650 58 Q670 52 690 48" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/></g>
                                 </g>
-                                <g class="fall-layer">
+                                <g class="fall-layer" data-z="5" data-seg="plant">
                                     <g class="p" style="--x:340px;--d:0s"><circle r="3.4"/></g><g class="p" style="--x:410px;--d:-2s"><circle r="3"/></g>
                                     <g class="p" style="--x:470px;--d:-4s"><circle r="3.6"/></g><g class="p" style="--x:530px;--d:-1s"><circle r="2.8"/></g>
                                     <g class="p" style="--x:600px;--d:-5s"><circle r="3.2"/></g><g class="p" style="--x:660px;--d:-3s"><circle r="3"/></g>
@@ -104,18 +97,18 @@
                                 </g>
                             </g>
                         </g>
-                        <g class="hot" tabindex="0" data-tip="Travel &amp; hiking: hackathons took me to Helsinki, Zurich and the Austrian Alps"><rect x="307" y="47" width="386" height="230" fill="transparent"/></g>
-                        <rect x="300" y="40" width="400" height="290" rx="4" fill="none" class="frame" stroke-width="14"/>
-                        <rect x="496" y="40" width="8" height="290" class="frame-fill"/>
-                        <rect x="300" y="181" width="400" height="8" class="frame-fill"/>
-                        <rect x="276" y="326" width="448" height="18" rx="5" class="sill"/>
-                        <rect x="240" y="24" width="520" height="6" rx="3" class="rod"/>
-                        <path class="curtain" d="M250 30 H330 Q318 120 330 210 Q322 290 300 360 H262 Q270 250 258 150 Q262 80 250 30Z"/>
-                        <path class="curtain" d="M750 30 H670 Q682 120 670 210 Q678 290 700 360 H738 Q730 250 742 150 Q738 80 750 30Z"/>
-                        <path d="M20 18 Q130 60 240 26 M760 26 Q870 62 980 18" fill="none" stroke="#B9AEC8" stroke-width="1.5"/>
-                        <g class="fairy"><circle cx="60" cy="32" r="4.5"/><circle cx="110" cy="42" r="4.5"/><circle cx="160" cy="42" r="4.5"/><circle cx="210" cy="33" r="4.5"/><circle cx="800" cy="35" r="4.5"/><circle cx="850" cy="44" r="4.5"/><circle cx="900" cy="41" r="4.5"/><circle cx="950" cy="29" r="4.5"/></g>
+                        <g class="hot" tabindex="0" data-z="7" data-seg="terrain" data-tip="Travel &amp; hiking: I've wandered through many European countries just to explore, and I'm happiest on a trail with mountains and fresh air"><rect x="307" y="47" width="386" height="230" fill="transparent"/></g>
+                        <rect x="300" y="40" width="400" height="290" rx="4" fill="none" class="frame" stroke-width="14" data-z="3" data-seg="window"/>
+                        <rect x="496" y="40" width="8" height="290" class="frame-fill" data-z="3" data-seg="window"/>
+                        <rect x="300" y="181" width="400" height="8" class="frame-fill" data-z="3" data-seg="window"/>
+                        <rect x="276" y="326" width="448" height="18" rx="5" class="sill" data-z="3" data-seg="window"/>
+                        <rect x="240" y="24" width="520" height="6" rx="3" class="rod" data-z="3" data-seg="window"/>
+                        <path class="curtain" data-z="3" data-seg="window" d="M250 30 H330 Q318 120 330 210 Q322 290 300 360 H262 Q270 250 258 150 Q262 80 250 30Z"/>
+                        <path class="curtain" data-z="3" data-seg="window" d="M750 30 H670 Q682 120 670 210 Q678 290 700 360 H738 Q730 250 742 150 Q738 80 750 30Z"/>
+                        <path d="M20 18 Q130 60 240 26 M760 26 Q870 62 980 18" fill="none" stroke="#B7BABF" stroke-width="1.5" data-z="4" data-seg="decor"/>
+                        <g class="fairy" data-z="4" data-seg="decor"><circle cx="60" cy="32" r="4.5"/><circle cx="110" cy="42" r="4.5"/><circle cx="160" cy="42" r="4.5"/><circle cx="210" cy="33" r="4.5"/><circle cx="800" cy="35" r="4.5"/><circle cx="850" cy="44" r="4.5"/><circle cx="900" cy="41" r="4.5"/><circle cx="950" cy="29" r="4.5"/></g>
 
-                        <g class="hot cat" transform="translate(250 0)" tabindex="0" data-tip="My rubber-duck debugging partner">
+                        <g class="hot cat" data-z="3" data-seg="animal" transform="translate(250 0)" tabindex="0" data-tip="Chief napping officer of the windowsill">
                             <path class="tail" d="M410 322 Q448 324 446 296 Q445 282 434 286" fill="none" stroke-width="7" stroke-linecap="round"/>
                             <ellipse cx="388" cy="310" rx="28" ry="19" class="cat-body"/>
                             <path d="M352 284 L356 262 L368 276 Z M378 276 L390 262 L392 284 Z" class="cat-body"/>
@@ -124,73 +117,127 @@
                             <circle cx="365" cy="287" r="2.2" class="pupil" data-cx="365" data-cy="287" data-off="250"/>
                             <circle cx="380" cy="287" r="2.2" class="pupil" data-cx="380" data-cy="287" data-off="250"/>
                         </g>
-                        <rect x="46" y="118" width="206" height="10" rx="3" class="wood"/>
-                        <g class="hot" tabindex="0" data-tip="Reading: novels on the shelf, papers on the desk">
-                            <rect x="58" y="74" width="14" height="44" rx="2" fill="#DCD0FF"/><rect x="74" y="80" width="12" height="38" rx="2" fill="#FFC9DE"/><rect x="88" y="70" width="16" height="48" rx="2" fill="#C6EBD8"/><rect x="106" y="84" width="10" height="34" rx="2" fill="#FFEFAE"/>
+                        <rect x="46" y="118" width="206" height="10" rx="3" class="wood" data-z="3" data-seg="furniture"/>
+                        <rect x="884" y="304" width="104" height="8" rx="3" class="wood" data-z="3" data-seg="furniture"/>
+                        <g class="hot" tabindex="0" data-z="3" data-seg="books" data-tip="Reading: mystery, history &amp; stories that stay with you. Favourites: A Thousand Splendid Suns, City of Djinns, Eye of the Needle, And Then There Were None">
+                            <rect x="50" y="54" width="186" height="66" fill="transparent"/>
+                            <rect x="56" y="60" width="40" height="60" rx="2" fill="#2D3136" opacity=".12"/><rect x="54" y="58" width="40" height="60" rx="2" fill="#E9E1D6"/><image href="assets/books/thousand-splendid-suns.webp" x="54" y="58" width="40" height="60" preserveAspectRatio="xMidYMid slice"><title>A Thousand Splendid Suns</title></image>
+                            <rect x="102" y="60" width="40" height="60" rx="2" fill="#2D3136" opacity=".12"/><rect x="100" y="58" width="40" height="60" rx="2" fill="#E9E1D6"/><image href="assets/books/city-of-djinns.webp" x="100" y="58" width="40" height="60" preserveAspectRatio="xMidYMid slice"><title>City of Djinns</title></image>
+                            <rect x="148" y="60" width="40" height="60" rx="2" fill="#2D3136" opacity=".12"/><rect x="146" y="58" width="40" height="60" rx="2" fill="#E9E1D6"/><image href="assets/books/eye-of-the-needle.webp" x="146" y="58" width="40" height="60" preserveAspectRatio="xMidYMid slice"><title>Eye of the Needle</title></image>
+                            <rect x="194" y="60" width="40" height="60" rx="2" fill="#2D3136" opacity=".12"/><rect x="192" y="58" width="40" height="60" rx="2" fill="#E9E1D6"/><image href="assets/books/and-then-there-were-none.webp" x="192" y="58" width="40" height="60" preserveAspectRatio="xMidYMid slice"><title>And Then There Were None</title></image>
                         </g>
-                        <g class="hot" tabindex="0" data-tip="1st place: CogCoVi Mini-Hackathon #11">
-                            <path d="M150 86 h26 v6 q0 18 -13 20 q-13 -2 -13 -20z" fill="#F5C96B"/><rect x="159" y="110" width="8" height="6" fill="#E0B054"/><rect x="153" y="114" width="20" height="5" rx="1.5" fill="#C9984A"/>
+                        <g class="hot" tabindex="0" data-z="3" data-seg="decor" data-tip="1st place: CogCoVi Mini-Hackathon #11" transform="translate(744 185)">
+                            <path d="M150 86 h26 v6 q0 18 -13 20 q-13 -2 -13 -20z" fill="#E2C27E"/><rect x="159" y="110" width="8" height="6" fill="#CCAA68"/><rect x="153" y="114" width="20" height="5" rx="1.5" fill="#B7945C"/>
                         </g>
-                        <g class="hot" tabindex="0" data-tip="Photography">
-                            <rect x="194" y="92" width="46" height="26" rx="5" fill="#5E5672"/><circle cx="217" cy="105" r="9" fill="#C9E4FF" stroke="#2B2340" stroke-width="3"/>
+                        <g class="hot" tabindex="0" data-z="3" data-seg="electronics" data-tip="Photography" transform="translate(736 186)">
+                            <rect x="194" y="92" width="46" height="26" rx="5" fill="#606368"/><circle cx="217" cy="105" r="9" fill="#D1E4F7" stroke="#2D3136" stroke-width="3"/>
                         </g>
-                        <g class="hot" tabindex="0" data-tip="Painting &amp; sketching: my favourite way to switch off">
+                        <g class="hot" tabindex="0" data-z="3" data-seg="decor" data-tip="Painting &amp; sketching: my favourite way to switch off">
                             <rect x="80" y="160" width="140" height="196" rx="4" class="wood"/>
                             <rect x="88" y="168" width="124" height="180" fill="#fff"/>
                             <image href="assets/frame-photo.webp" x="92" y="172" width="116" height="172" preserveAspectRatio="xMidYMid slice"/>
                         </g>
-                        <g class="hot" tabindex="0" data-tip="Badminton">
-                            <rect x="876" y="150" width="8" height="58" rx="3" fill="#C99B7B"/><rect x="875" y="190" width="10" height="20" rx="3" fill="#FFC9DE"/>
-                            <ellipse cx="880" cy="110" rx="30" ry="40" fill="none" stroke="#B8A7F0" stroke-width="6"/>
-                            <path d="M862 82 V138 M871 74 V146 M880 71 V149 M889 74 V146 M898 82 V138 M854 96 H906 M851 110 H909 M854 124 H906" stroke="#B8A7F0" stroke-width="1.2" opacity=".7"/>
+                        <g class="hot" tabindex="0" data-z="3" data-seg="decor" data-tip="Badminton">
+                            <rect x="876" y="150" width="8" height="58" rx="3" fill="#BE9D86"/><rect x="875" y="190" width="10" height="20" rx="3" fill="#ECE0DC"/>
+                            <ellipse cx="880" cy="110" rx="30" ry="40" fill="none" stroke="#C3CAD4" stroke-width="6"/>
+                            <path d="M862 82 V138 M871 74 V146 M880 71 V149 M889 74 V146 M898 82 V138 M854 96 H906 M851 110 H909 M854 124 H906" stroke="#C3CAD4" stroke-width="1.2" opacity=".7"/>
                         </g>
-                        <g class="hot" tabindex="0" data-tip="Singing &amp; slice-of-life anime">
-                            <path d="M762 222 Q762 174 790 174 Q818 174 818 222" fill="none" stroke="#5E5672" stroke-width="6" stroke-linecap="round"/>
-                            <rect x="752" y="212" width="18" height="30" rx="8" fill="#FFC9DE"/><rect x="810" y="212" width="18" height="30" rx="8" fill="#FFC9DE"/>
+                        <g class="hot" tabindex="0" data-z="3" data-seg="electronics" data-tip="Singing, listening to music &amp; dancing around the room">
+                            <g class="notes"><text x="826" y="196">♪</text><text x="742" y="204">♫</text></g>
+                            <path d="M762 222 Q762 174 790 174 Q818 174 818 222" fill="none" stroke="#606368" stroke-width="6" stroke-linecap="round"/>
+                            <rect x="752" y="212" width="18" height="30" rx="8" fill="#ECE0DC"/><rect x="810" y="212" width="18" height="30" rx="8" fill="#ECE0DC"/>
                         </g>
-                        <rect x="130" y="398" width="740" height="16" rx="4" class="wood"/>
+                        <g data-z="2" data-seg="furniture"><rect x="130" y="398" width="740" height="16" rx="4" class="wood"/>
                         <rect x="160" y="414" width="14" height="110" class="wood-dark"/><rect x="826" y="414" width="14" height="110" class="wood-dark"/>
-                        <rect x="640" y="414" width="186" height="46" class="wood-dark"/>
-                        <g class="hot lamp" transform="translate(464 0) scale(-1 1)" tabindex="0" role="button" aria-label="Switch the room between day and night" data-tip="Click to switch day and night">
+                        <rect x="640" y="414" width="186" height="46" class="wood-dark"/></g>
+                        <g class="hot lamp" data-z="2" data-seg="electronics" transform="translate(464 0) scale(-1 1)" tabindex="0" role="button" aria-label="Switch the room between day and night" data-tip="Click to switch day and night">
                             <circle cx="200" cy="330" r="110" fill="url(#lampglow)" class="glow"/>
-                            <ellipse cx="232" cy="396" rx="28" ry="6" fill="#5E5672"/>
-                            <path d="M232 394 L254 334 L206 300" fill="none" stroke="#5E5672" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-                            <path d="M180 280 L232 302 L214 330 Z" fill="#FFC9DE" stroke="#2B2340" stroke-width="2" stroke-linejoin="round"/>
+                            <ellipse cx="232" cy="396" rx="28" ry="6" fill="#606368"/>
+                            <path d="M232 394 L254 334 L206 300" fill="none" stroke="#606368" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M180 280 L232 302 L214 330 Z" fill="#ECE0DC" stroke="#2D3136" stroke-width="2" stroke-linejoin="round"/>
                             <circle cx="210" cy="318" r="6" class="bulb"/>
                         </g>
-                        <g class="hot" tabindex="0" data-tip="My thesis: monocular depth estimation for prostheses (paper accepted)">
-                            <rect x="276" y="382" width="92" height="16" rx="2" fill="#B8A7F0"/><rect x="284" y="368" width="80" height="14" rx="2" fill="#C6EBD8"/><rect x="280" y="356" width="86" height="12" rx="2" fill="#FFD5C4"/>
+                        <g class="hot monitor" tabindex="0" data-z="3" data-seg="electronics" data-tip="Now playing: Kiki's Delivery Service, my forever comfort anime">
+                            <rect x="392" y="312" width="14" height="80" fill="#606368"/><ellipse cx="399" cy="396" rx="30" ry="5" fill="#606368"/>
+                            <rect x="314" y="208" width="170" height="108" rx="7" fill="#2D3136"/>
+                            <g clip-path="url(#mon)">
+                                <rect x="320" y="214" width="158" height="96" fill="url(#monsky)"/>
+                                <g class="mcloud" fill="#fff" opacity=".85"><ellipse cx="350" cy="234" rx="14" ry="5"/><ellipse cx="440" cy="228" rx="18" ry="6"/></g>
+                                <rect x="320" y="282" width="158" height="28" fill="#8CB2D1"/>
+                                <path d="M320 284 H478" stroke="#fff" stroke-opacity=".6" stroke-width="1.2"/>
+                                <path d="M398 286 Q420 262 478 258 V292 H398Z" fill="#B9CFA3"/>
+                                <g class="mtown">
+                                    <rect x="420" y="266" width="9" height="12" fill="#FBF2E4"/><path d="M418 267 L424.5 259 L431 267Z" fill="#E36B5B"/>
+                                    <rect x="433" y="262" width="8" height="15" fill="#FBF2E4"/><path d="M431 263 L437 255 L443 263Z" fill="#F08A4B"/>
+                                    <rect x="446" y="252" width="7" height="24" fill="#F2E6D5"/><path d="M445 253 L449.5 242 L454 253Z" fill="#6A8FB4"/><circle cx="449.5" cy="258" r="2" fill="#fff"/>
+                                    <rect x="457" y="260" width="10" height="16" fill="#FBF2E4"/><path d="M455 261 L462 253 L469 261Z" fill="#E36B5B"/>
+                                </g>
+                                <g class="witch">
+                                    <path d="M-16 4 L14 0" stroke="#735C4F" stroke-width="2" stroke-linecap="round"/>
+                                    <path d="M-16 4 l-6 -4 l1 8z" fill="#DAC18A"/>
+                                    <path d="M-4 3 L0 -10 L6 3Z" fill="#2D3136"/>
+                                    <circle cx="1" cy="-12" r="3.6" fill="#EED4C6"/>
+                                    <path d="M-2 -15 a3.6 3.6 0 0 1 6 0z" fill="#2D3136"/>
+                                    <path d="M1 -16 l-5 -3 v6z M1 -16 l5 -3 v6z" fill="#E2455A"/>
+                                    <circle cx="11" cy="-1" r="2.4" fill="#2D3136"/>
+                                </g>
+                            </g>
+                            <rect x="326" y="304" width="146" height="2" rx="1" fill="#fff" opacity=".35"/>
+                            <rect x="326" y="304" width="146" height="2" rx="1" fill="#DDC8C0" class="mprog"/>
                         </g>
-                        <g class="hot" tabindex="0" data-tip="Day job: building a self-service AI platform at Siemens Healthineers">
-                            <rect x="430" y="298" width="140" height="96" rx="6" fill="#2B2340"/>
+                        <g class="hot" tabindex="0" data-z="2" data-seg="books" data-tip="My thesis: monocular depth estimation for prostheses (paper accepted)">
+                            <rect x="276" y="382" width="92" height="16" rx="2" fill="#C3CAD4"/><rect x="284" y="368" width="80" height="14" rx="2" fill="#CBE6D8"/><rect x="280" y="356" width="86" height="12" rx="2" fill="#F7D8CC"/>
+                        </g>
+                        <g class="hot" tabindex="0" data-z="2" data-seg="electronics" data-tip="Day job: building a self-service AI platform at Siemens Healthineers">
+                            <rect x="430" y="298" width="140" height="96" rx="6" fill="#2D3136"/>
                             <g clip-path="url(#screen)">
-                                <rect x="436" y="304" width="128" height="84" fill="#211B33"/>
-                                <g class="code"><rect x="444" y="312" width="40" height="4" rx="2" fill="#FF9EC2"/><rect x="452" y="322" width="56" height="4" rx="2" fill="#DCD0FF"/><rect x="452" y="332" width="34" height="4" rx="2" fill="#FFEFAE"/><rect x="460" y="342" width="62" height="4" rx="2" fill="#C6EBD8"/><rect x="452" y="352" width="28" height="4" rx="2" fill="#FF9EC2"/><rect x="444" y="362" width="48" height="4" rx="2" fill="#FFEFAE"/><rect x="452" y="372" width="66" height="4" rx="2" fill="#C9E4FF"/></g>
+                                <rect x="436" y="304" width="128" height="84" fill="#24262A"/>
+                                <g class="code"><rect x="444" y="312" width="40" height="4" rx="2" fill="#DDC8C0"/><rect x="452" y="322" width="56" height="4" rx="2" fill="#E4E7EB"/><rect x="452" y="332" width="34" height="4" rx="2" fill="#F4E8B9"/><rect x="460" y="342" width="62" height="4" rx="2" fill="#CBE6D8"/><rect x="452" y="352" width="28" height="4" rx="2" fill="#DDC8C0"/><rect x="444" y="362" width="48" height="4" rx="2" fill="#F4E8B9"/><rect x="452" y="372" width="66" height="4" rx="2" fill="#D1E4F7"/></g>
                                 <rect x="444" y="372" width="5" height="8" fill="#fff" class="caret"/>
                             </g>
-                            <path d="M414 394 H586 L578 404 H422 Z" fill="#9A8BA8"/>
+                            <path d="M414 394 H586 L578 404 H422 Z" fill="#95999E"/>
                         </g>
-                        <g class="hot" tabindex="0" data-tip="Fuel for hackathons">
+                        <g class="hot" tabindex="0" data-z="2" data-seg="decor" data-tip="Fuel for hackathons">
                             <g class="steam" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round"><path d="M612 352 q-6 -10 0 -18 q6 -8 0 -16"/><path d="M624 354 q-6 -10 0 -18 q6 -8 0 -16"/></g>
-                            <rect x="602" y="362" width="32" height="36" rx="6" fill="#C6EBD8" stroke="#2B2340" stroke-width="2"/>
-                            <path d="M634 372 q12 0 12 10 q0 10 -12 10" fill="none" stroke="#2B2340" stroke-width="2"/>
+                            <rect x="602" y="362" width="32" height="36" rx="6" fill="#CBE6D8" stroke="#2D3136" stroke-width="2"/>
+                            <path d="M634 372 q12 0 12 10 q0 10 -12 10" fill="none" stroke="#2D3136" stroke-width="2"/>
                         </g>
-                        <g class="hot" tabindex="0" data-tip="Sudoku">
-                            <rect x="664" y="380" width="70" height="18" rx="2" fill="#FFEFAE" stroke="#2B2340" stroke-width="2" transform="skewX(-20) translate(140 0)"/>
+                        <g class="hot" tabindex="0" data-z="2" data-seg="books" data-tip="Sudoku">
+                            <rect x="664" y="380" width="70" height="18" rx="2" fill="#F4E8B9" stroke="#2D3136" stroke-width="2" transform="skewX(-20) translate(140 0)"/>
                         </g>
-                        <g class="hot" tabindex="0" data-tip="Hiking &amp; the outdoors">
-                            <g class="leaves" fill="#9FD6BB" stroke="#5B9C7E" stroke-width="1.5"><path d="M810 362 Q786 330 790 300 Q812 326 810 362Z"/><path d="M812 362 Q820 320 846 304 Q842 342 812 362Z"/><path d="M811 362 Q796 346 774 344 Q790 366 811 362Z"/><path d="M812 362 Q832 344 852 346 Q838 368 812 362Z"/></g>
-                            <path d="M790 360 H834 L828 398 H796 Z" fill="#FFD5C4" stroke="#2B2340" stroke-width="2"/>
+                        <g class="hot" tabindex="0" data-z="2" data-seg="plant" data-tip="Plant parent: my rubber plant is thriving (mostly)">
+                            <g class="rubber">
+                                <path d="M812 362 Q806 326 812 286 M810 334 Q826 318 840 312" fill="none" stroke="#735C4F" stroke-width="3.5" stroke-linecap="round"/>
+                                <g transform="translate(786 344) rotate(-22)"><ellipse rx="22" ry="10" class="rleaf"/><path d="M-19 0 H19" fill="none" stroke="#AFCEBB" stroke-width="1.2" stroke-linecap="round" opacity=".8"/></g><g transform="translate(838 340) rotate(18)"><ellipse rx="21" ry="10" class="rleaf2"/><path d="M-18 0 H18" fill="none" stroke="#AFCEBB" stroke-width="1.2" stroke-linecap="round" opacity=".8"/></g><g transform="translate(790 316) rotate(-36)"><ellipse rx="22" ry="10" class="rleaf2"/><path d="M-19 0 H19" fill="none" stroke="#AFCEBB" stroke-width="1.2" stroke-linecap="round" opacity=".8"/></g>
+                                <g transform="translate(852 306) rotate(28)"><ellipse rx="20" ry="9.5" class="rleaf"/><path d="M-17 0 H17" fill="none" stroke="#AFCEBB" stroke-width="1.2" stroke-linecap="round" opacity=".8"/></g><g transform="translate(830 300) rotate(52)"><ellipse rx="18" ry="9" class="rleaf2"/><path d="M-15 0 H15" fill="none" stroke="#AFCEBB" stroke-width="1.2" stroke-linecap="round" opacity=".8"/></g><g transform="translate(794 290) rotate(-50)"><ellipse rx="19" ry="9" class="rleaf"/><path d="M-16 0 H16" fill="none" stroke="#AFCEBB" stroke-width="1.2" stroke-linecap="round" opacity=".8"/></g>
+                                <g transform="translate(814 276) rotate(6)"><ellipse rx="9" ry="15" class="rleaf"/><path d="M-6 0 H6" fill="none" stroke="#AFCEBB" stroke-width="1.2" stroke-linecap="round" opacity=".8"/></g>
+                                <path d="M816 262 q5 -9 1 -15 q-6 6 -4 15z" fill="#C1AAA2"/>
+                            </g>
+                            <path d="M790 360 H834 L828 398 H796 Z" fill="#E8C6B8" stroke="#2D3136" stroke-width="2"/>
+                            <path d="M792 368 H832" stroke="#2D3136" stroke-width="1.5" opacity=".35"/>
                         </g>
                     </svg>
                     <div class="scene-tip" role="status" aria-live="polite"></div>
                     <span class="room-hint">tap things in my room ✦</span>
+                    <span class="scan" aria-hidden="true"></span>
                 </div>
-                <figcaption class="seasons" role="radiogroup" aria-label="Season">
-                    <button role="radio" aria-checked="true" data-season="spring">spring</button>
-                    <button role="radio" aria-checked="false" data-season="summer">summer</button>
-                    <button role="radio" aria-checked="false" data-season="fall">fall</button>
-                    <button role="radio" aria-checked="false" data-season="winter">winter</button>
+                <figcaption class="lens">
+                    <div class="lens-pick" role="radiogroup" aria-label="View the room as">
+                        <span class="lens-label">see it through</span>
+                        <button role="radio" aria-checked="true" data-view="rgb">your eyes</button>
+                        <button role="radio" aria-checked="false" data-view="depth">a depth model</button>
+                        <button role="radio" aria-checked="false" data-view="seg">a segmentation model</button>
+                    </div>
+                    <div class="lens-legend" aria-hidden="true">
+                        <div class="lg-depth"><span>near</span><i class="ramp"></i><span>far</span></div>
+                        <div class="lg-seg">
+                            <span style="--c:#DDC8C0">animal</span><span style="--c:#EFD39A">electronics</span><span style="--c:#A6D1BF">plant</span>
+                            <span style="--c:#CCD2DA">books</span><span style="--c:#E8BC9D">furniture</span><span style="--c:#AAC6E5">window</span>
+                            <span style="--c:#D3C0B9">decor</span><span style="--c:#C1DFEF">sky</span><span style="--c:#BDCFA3">terrain</span>
+                            <span style="--c:#D2C8BC">building</span><span style="--c:#D3B8AE">vehicle</span><span style="--c:#EBEDF0">wall</span><span style="--c:#C8CBD0">floor</span>
+                        </div>
+                    </div>
+                    <p class="lens-note" aria-live="polite"></p>
                 </figcaption>
             </figure>
             <p class="hero-foot">Feel free to look around my room, or scroll down for my work ↓</p>
@@ -200,20 +247,33 @@
         <section id="work" class="section">
             <div class="sec-head reveal">
                 <p class="kicker">01 · Experience</p>
-                <h2>Where I've been <em>building</em></h2>
+                <h2>The line so far, <em>next stop: wherever it leads</em></h2>
             </div>
-            <div class="jobs reveal">
-                <div class="j-tabs" role="tablist" aria-label="Experience">
-                    <button role="tab" id="tab-0" aria-controls="job-0" aria-selected="true" tabindex="0" style="--c: #F6C9D8"><span class="t-yr">2026 –</span><span class="t-org">Siemens Healthineers</span><span class="t-role">AI Engineer</span></button>
-                    <button role="tab" id="tab-1" aria-controls="job-1" aria-selected="false" tabindex="-1" style="--c: #DDD3FB"><span class="t-yr">2025</span><span class="t-org">Siemens Healthineers</span><span class="t-role">AI/ML Working Student</span></button>
-                    <button role="tab" id="tab-2" aria-controls="job-2" aria-selected="false" tabindex="-1" style="--c: #CDEBDC"><span class="t-yr">2025</span><span class="t-org">Mercedes-Benz AG</span><span class="t-role">Data Science &amp; AI Intern</span></button>
-                    <button role="tab" id="tab-3" aria-controls="job-3" aria-selected="false" tabindex="-1" style="--c: #FBE6A6"><span class="t-yr">2024</span><span class="t-org">Fraunhofer IIS</span><span class="t-role">Machine Learning Intern</span></button>
-                    <button role="tab" id="tab-4" aria-controls="job-4" aria-selected="false" tabindex="-1" style="--c: #CFE3FB"><span class="t-yr">2024</span><span class="t-org">Surgical Planning Lab</span><span class="t-role">Working Student</span></button>
-                    <button role="tab" id="tab-5" aria-controls="job-5" aria-selected="false" tabindex="-1" style="--c: #FBD7C7"><span class="t-yr">2022</span><span class="t-org">ZS Associates</span><span class="t-role">Data Engineer</span></button>
-                    <button role="tab" id="tab-6" aria-controls="job-6" aria-selected="false" tabindex="-1" style="--c: #F6C9D8"><span class="t-yr">2020</span><span class="t-org">Tata Consultancy Services</span><span class="t-role">System Engineer</span></button>
+            <div class="metro reveal">
+                <div class="metro-scroll">
+                    <svg class="metro-svg" viewBox="0 0 1000 260" role="tablist" aria-label="Career stations">
+                    <text x="70" y="40" class="zone">India · data engineering</text>
+                    <text x="560" y="40" class="zone">Germany · ML, research &amp; AI</text>
+                    <path class="ln ln-in" d="M60 190 C140 190 170 150 250 150"/>
+                    <path class="ln-fly" d="M250 150 Q330 40 400 120"/>
+                    <path class="ln ln-de" d="M400 120 C450 160 480 190 530 190 C580 190 590 140 640 140 C690 140 700 190 750 190 C800 190 810 130 860 130 C900 130 920 150 950 150"/>
+                    <path id="route" d="M60 190 C140 190 170 150 250 150 Q330 40 400 120 C450 160 480 190 530 190 C580 190 590 140 640 140 C690 140 700 190 750 190 C800 190 810 130 860 130 C900 130 920 150 950 150" fill="none" stroke="none"/>
+                    <g class="stations"></g>
+                    <g class="mover">
+                        <g class="train">
+                            <path class="body" d="M-20 -8 H12 Q22 -8 24 0 Q22 8 12 8 H-20 Q-23 8 -23 4 V-4 Q-23 -8 -20 -8Z"/>
+                            <rect class="stripe" x="-23" y="2" width="45" height="2.4"/>
+                            <rect class="win" x="-17" y="-5" width="6" height="4" rx="1"/><rect class="win" x="-8" y="-5" width="6" height="4" rx="1"/><rect class="win" x="1" y="-5" width="6" height="4" rx="1"/>
+                            <path class="win" d="M12 -5 h5 q3 1 4 4 h-9z"/>
+                        </g>
+                        <path class="plane" d="M-14 -1.5 L4 -2 L12 -10 H16 L11 -2 L18 -1.6 L21 -5 H23 L21.5 0 L23 5 H21 L18 1.6 L11 2 L16 10 H12 L4 2 L-14 1.5Z" opacity="0"/>
+                    </g>
+                </svg>
                 </div>
-                <div class="j-panels">
-                    <article role="tabpanel" id="job-0" aria-labelledby="tab-0" class="j-panel" style="--c: #F6C9D8">
+                <div class="ticket">
+                    <div class="stub" aria-hidden="true"><small></small><b></b><span></span></div>
+                    <div class="j-panels" aria-live="polite">
+                    <article role="tabpanel" id="job-0" aria-labelledby="tab-0" class="j-panel" style="--c: #E8DCD7">
                         <p class="j-when">Oct 2026 – now · Erlangen · Hybrid Cloud, HPC &amp; AI</p>
                         <h3>AI Engineer <span>at Siemens Healthineers</span></h3>
                         <ul class="ticks">
@@ -222,7 +282,7 @@
                             <li>Consolidating tool discovery, evaluation and sandbox provisioning into one unified platform.</li>
                         </ul>
                     </article>
-                    <article role="tabpanel" id="job-1" aria-labelledby="tab-1" class="j-panel" style="--c: #DDD3FB" hidden>
+                    <article role="tabpanel" id="job-1" aria-labelledby="tab-1" class="j-panel" style="--c: #E3E6EB">
                         <p class="j-when">Sep 2025 – Sep 2026 · Erlangen · Cybersecurity</p>
                         <h3>AI/ML Working Student <span>at Siemens Healthineers</span></h3>
                         <ul class="ticks">
@@ -233,7 +293,7 @@
                         </ul>
                         <p class="chips">Python · FastAPI · Snowflake · Power Apps · Power Automate</p>
                     </article>
-                    <article role="tabpanel" id="job-2" aria-labelledby="tab-2" class="j-panel" style="--c: #CDEBDC" hidden>
+                    <article role="tabpanel" id="job-2" aria-labelledby="tab-2" class="j-panel" style="--c: #D1E7DC">
                         <p class="j-when">Feb – Aug 2025 · Stuttgart</p>
                         <h3>Data Science &amp; AI Intern <span>at Mercedes-Benz AG</span></h3>
                         <p class="j-stat"><b>+35%</b> customer engagement</p>
@@ -244,7 +304,7 @@
                         </ul>
                         <p class="chips">PySpark · Azure Databricks · MLflow · FastAPI · Docker · RAG</p>
                     </article>
-                    <article role="tabpanel" id="job-3" aria-labelledby="tab-3" class="j-panel" style="--c: #FBE6A6" hidden>
+                    <article role="tabpanel" id="job-3" aria-labelledby="tab-3" class="j-panel" style="--c: #EFE0B2">
                         <p class="j-when">Nov 2024 – Jan 2025 · Erlangen</p>
                         <h3>Machine Learning Intern <span>at Fraunhofer IIS</span></h3>
                         <ul class="ticks">
@@ -253,7 +313,7 @@
                         </ul>
                         <p class="chips">PyTorch · TensorFlow · OpenCV · IQA</p>
                     </article>
-                    <article role="tabpanel" id="job-4" aria-labelledby="tab-4" class="j-panel" style="--c: #CFE3FB" hidden>
+                    <article role="tabpanel" id="job-4" aria-labelledby="tab-4" class="j-panel" style="--c: #D5E4F5">
                         <p class="j-when">Aug – Oct 2024 · Erlangen · Surgical Planning &amp; Robotic Cognition Lab</p>
                         <h3>Working Student <span>at the Surgical Planning Lab</span></h3>
                         <p class="j-stat"><b>days → hours</b> manual workflow, automated</p>
@@ -263,7 +323,7 @@
                         </ul>
                         <p class="chips">PyTorch · Blender · Trimesh · Open3D</p>
                     </article>
-                    <article role="tabpanel" id="job-5" aria-labelledby="tab-5" class="j-panel" style="--c: #FBD7C7" hidden>
+                    <article role="tabpanel" id="job-5" aria-labelledby="tab-5" class="j-panel" style="--c: #F4DACE">
                         <p class="j-when">Jul 2022 – Sep 2023 · Pune</p>
                         <h3>Data Engineer <span>at ZS Associates</span></h3>
                         <p class="j-stat"><b>5B+</b> patient-level records</p>
@@ -273,7 +333,7 @@
                         </ul>
                         <p class="chips">Azure Databricks · PySpark · SQL · Azure Data Factory</p>
                     </article>
-                    <article role="tabpanel" id="job-6" aria-labelledby="tab-6" class="j-panel" style="--c: #F6C9D8" hidden>
+                    <article role="tabpanel" id="job-6" aria-labelledby="tab-6" class="j-panel" style="--c: #E8DCD7">
                         <p class="j-when">Jan 2020 – Jun 2022 · Ahmedabad</p>
                         <h3>System Engineer <span>at Tata Consultancy Services</span></h3>
                         <ul class="ticks">
@@ -282,7 +342,18 @@
                         </ul>
                         <p class="chips">AWS · PySpark · SQL · CI/CD</p>
                     </article>
+                    <article role="tabpanel" id="job-edu" class="j-panel" style="--c: #E8DCD7">
+                        <p class="j-when">2023 – 2026 · Erlangen · change here for Germany</p>
+                        <h3>M.Sc. Autonomy Technologies <span>at FAU Erlangen-Nürnberg</span></h3>
+                        <ul class="ticks">
+                            <li>Moved from India to Germany for my master's in Autonomy Technologies.</li>
+                            <li>Thesis: <b>monocular depth estimation</b> for lower-limb prosthesis control (paper accepted).</li>
+                        </ul>
+                        <p class="chips">Computer Vision · Robotics · Depth Estimation · PyTorch</p>
+                    </article>
+                    </div>
                 </div>
+                <p class="metro-hint">Click a station, or use ← → to ride the line</p>
             </div>
         </section>
 
@@ -298,26 +369,68 @@
                     <h3>Monocular Depth Estimation for Lower-Limb Prostheses Control</h3>
                     <p class="r-lead">Can a single knee-level camera tell a prosthesis what the ground ahead looks like? I benchmarked depth foundation models from a prosthetic viewpoint, then adapted them to it.</p>
                     <ol class="r-steps">
-                        <li><b>Benchmark</b><span>4 state-of-the-art monocular depth models on 3,144 prosthesis-view images</span></li>
-                        <li><b>Adapt</b><span>Fine-tuned Marigold with full fine-tuning and LoRA</span></li>
-                        <li><b>Perceive</b><span>18 vision-language + segmentation configurations for walkable-area detection</span></li>
+                        <li data-step="1"><b>Benchmark</b><span>4 state-of-the-art monocular depth models on 3,144 prosthesis-view images</span></li>
+                        <li data-step="2"><b>Adapt</b><span>Fine-tuned Marigold with full fine-tuning and LoRA</span></li>
+                        <li data-step="3"><b>Perceive</b><span>18 vision-language + segmentation configurations for walkable-area detection</span></li>
                     </ol>
                     <p class="chips">PyTorch · CUDA · OpenCV · Marigold · Depth Anything V2 · Depth Pro · VGGT · SAM3 · VLMs</p>
                 </div>
-                <div class="r-viz" aria-label="Key results">
-                    <p class="viz-label">Depth error (AbsRel, lower is better)</p>
-                    <div class="bars">
-                        <div class="bar-row"><span>zero-shot</span><div class="bar"><i style="--v: 100%"></i></div><b>0.160</b></div>
-                        <div class="bar-row good"><span>fine-tuned</span><div class="bar"><i style="--v: 50%"></i></div><b>0.080</b></div>
+                <div class="r-viz" data-step="1">
+                    <p class="viz-label">From the prosthesis' point of view</p>
+                    <div class="pv-frame">
+                        <svg class="pv" viewBox="0 0 320 200" role="img" aria-label="Knee-level camera view of a path with a step ahead, shown as a depth map or a walkable-area mask">
+                            <defs>
+                                <linearGradient id="dgrad" gradientUnits="userSpaceOnUse" x1="0" y1="200" x2="0" y2="80">
+                                    <stop offset="0" stop-color="#F4E9DA"/><stop offset=".35" stop-color="#D9B9A2"/><stop offset=".7" stop-color="#9A8A8C"/><stop offset="1" stop-color="#4F5B6B"/>
+                                </linearGradient>
+                                <filter id="pvblur" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="7"/></filter>
+                                <pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="2.4" height="6" fill="#B5735C" opacity=".55"/></pattern>
+                                <clipPath id="pvclip"><rect width="320" height="200"/></clipPath>
+                                <g id="pvrgb">
+                                    <rect width="320" height="80" fill="#E6EBEF"/>
+                                    <path d="M0 80 Q40 62 80 72 T170 66 T320 70 V80 H0Z" fill="#C9D2C6"/>
+                                    <path d="M0 80 H130 L20 200 H0Z M190 80 H320 V200 H300Z" fill="#C3CEB7"/>
+                                    <path d="M130 80 H190 L300 200 H20Z" fill="#DCD6CC"/>
+                                    <path d="M130 80 H190 L300 200 H20Z" fill="none" stroke="#C7C0B4" stroke-width="1"/>
+                                    <path d="M104 108 H216 L225 118 H95Z" fill="#D2CABE"/>
+                                    <path d="M95 118 H225 V129 H95Z" fill="#B7AEA2"/>
+                                    <g class="pv-foot"><rect x="55" y="140" width="9" height="34" rx="2" fill="#8D9298"/><path d="M38 200 L50 174 Q54 166 64 168 L70 172 Q80 186 108 193 Q116 196 112 200Z" fill="#3E4148"/></g>
+                                </g>
+                            </defs>
+                            <g clip-path="url(#pvclip)">
+                                <g class="pv-rgb"><use href="#pvrgb"/></g>
+                                <g class="pv-depth">
+                                    <rect width="320" height="80" fill="#465161"/>
+                                    <path d="M0 80 H320 V200 H0Z" fill="url(#dgrad)"/>
+                                    <path d="M95 118 H225 V129 H95Z" fill="#C6A38E"/>
+                                    <path d="M104 108 H216 L225 118 H95Z" fill="#AE9289"/>
+                                    <g class="pv-noise" filter="url(#pvblur)">
+                                        <ellipse cx="250" cy="160" rx="38" ry="18" fill="#7D8794"/>
+                                        <ellipse cx="80" cy="102" rx="30" ry="12" fill="#E8D3BF"/>
+                                        <ellipse cx="165" cy="122" rx="70" ry="9" fill="#9C8D8E"/>
+                                        <ellipse cx="200" cy="92" rx="26" ry="8" fill="#D2B49E"/>
+                                    </g>
+                                    <g class="pv-foot"><rect x="55" y="140" width="9" height="34" rx="2" fill="#F7EEE3"/><path d="M38 200 L50 174 Q54 166 64 168 L70 172 Q80 186 108 193 Q116 196 112 200Z" fill="#FBF5EC"/></g>
+                                </g>
+                                <g class="pv-walk">
+                                    <use href="#pvrgb" opacity=".55"/>
+                                    <path d="M86 129 H234 L300 200 H20Z" fill="#7FA58C" opacity=".55"/>
+                                    <path d="M86 129 H234 L300 200 H20Z" fill="none" stroke="#4E7A5F" stroke-width="1.4" stroke-dasharray="4 3"/>
+                                    <path d="M95 108 H225 V129 H95Z" fill="url(#hatch)"/>
+                                    <text x="160" y="168" class="pv-lab">walkable</text>
+                                    <text x="160" y="103" class="pv-lab pv-lab2">step ahead</text>
+                                </g>
+                            </g>
+                        </svg>
+                        <span class="pv-badge"></span>
+                        <svg class="pv-inset" viewBox="0 0 320 200" aria-hidden="true"><use href="#pvrgb"/></svg>
                     </div>
-                    <p class="viz-note">↓ 50% error after adapting to the prosthetic viewpoint</p>
-                    <div class="viz-split">
-                        <div class="ring" style="--p: 92">
-                            <svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="50" class="ring-bg"/><circle cx="60" cy="60" r="50" class="ring-fg"/></svg>
-                            <div class="ring-num"><b>0.920</b><span>IoU</span></div>
-                        </div>
-                        <p class="ring-cap">Best walkable-area detection, out of 18 VLM + segmentation setups</p>
+                    <div class="pv-tabs" role="tablist" aria-label="Thesis stages">
+                        <button role="tab" data-step="1" aria-selected="true">Benchmark</button>
+                        <button role="tab" data-step="2" aria-selected="false">Adapt</button>
+                        <button role="tab" data-step="3" aria-selected="false">Perceive</button>
                     </div>
+                    <div class="pv-stat" aria-live="polite"><b>0.160</b><div><span class="pv-what">AbsRel depth error</span><span class="pv-sub">best of 4 zero-shot models</span></div><em class="pv-delta"></em></div>
                 </div>
             </article>
 
@@ -356,15 +469,34 @@
                 <p class="sec-sub">Hover or tap a card to flip it.</p>
             </div>
             <div class="shelf">
-                <article class="flip reveal" tabindex="0" style="--c: #CDEBDC; --c2: #F2FAF6">
+                <article class="flip reveal" tabindex="0" style="--c: #EFE7DC; --c2: #F6F1EA">
                     <div class="flip-inner">
                         <div class="flip-front">
-                            <span class="f-badge">1st place · CogCoVi #11</span>
-                            <svg class="f-icon" viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 34 H54 C54 46 44 54 32 54 C20 54 10 46 10 34Z"/><path d="M22 28 C22 20 28 16 32 22 C36 14 44 18 42 28"/><path d="M30 12 C32 8 36 8 38 10"/><circle cx="26" cy="40" r="1.5"/><circle cx="38" cy="42" r="1.5"/></svg>
-                            <h3>CalT</h3>
-                            <p class="f-sub">AI-powered nutrition tracker</p>
-                            <p class="f-kicker">Open source · Android</p>
-                            <span class="f-hint">↻</span>
+                            <div class="f-stage">
+                            <svg class="f-art" viewBox="0 0 200 200" aria-hidden="true">
+                                <rect x="58" y="8" width="84" height="184" rx="16" class="phone"/>
+                                <rect x="63" y="14" width="74" height="172" rx="11" class="screen"/>
+                                <rect x="88" y="18" width="24" height="5" rx="2.5" class="phone"/>
+                                <circle cx="100" cy="62" r="27" class="plate"/><circle cx="100" cy="62" r="20" class="plate-in"/>
+                                <path d="M86 58 q6 -12 16 -6 q-2 10 -16 6z" class="leaf-a"/><path d="M90 66 q4 -8 12 -4 q-2 8 -12 4z" class="leaf-b"/>
+                                <path d="M102 54 q12 -2 14 8 q-8 6 -14 -8z" class="salmon"/><ellipse cx="104" cy="72" rx="9" ry="5" class="rice"/>
+                                <circle cx="84" cy="116" r="12" class="ring-bg2"/><circle cx="84" cy="116" r="12" class="ring-fg2" transform="rotate(-90 84 116)"/>
+                                <text x="84" y="119" class="ring-t">540</text>
+                                <rect x="102" y="107" width="28" height="3.5" rx="1.75" class="mb"/><rect x="102" y="107" width="20" height="3.5" rx="1.75" class="mb-p"/>
+                                <rect x="102" y="115" width="28" height="3.5" rx="1.75" class="mb"/><rect x="102" y="115" width="14" height="3.5" rx="1.75" class="mb-c"/>
+                                <rect x="102" y="123" width="28" height="3.5" rx="1.75" class="mb"/><rect x="102" y="123" width="22" height="3.5" rx="1.75" class="mb-f"/>
+                                <rect x="70" y="140" width="60" height="7" rx="3.5" class="ln1"/><rect x="70" y="151" width="44" height="7" rx="3.5" class="ln1"/>
+                                <rect x="70" y="166" width="60" height="13" rx="6.5" class="cta"/>
+                                <g class="float f1"><rect x="2" y="44" width="56" height="20" rx="10" class="pill"/><text x="30" y="57.5" class="pill-t">≈ 540 kcal</text></g>
+                                <g class="float f2"><rect x="140" y="96" width="58" height="20" rx="10" class="pill"/><text x="169" y="109.5" class="pill-t">+12 g protein</text></g>
+                            </svg>
+                            </div>
+                            <div class="f-body">
+                                <p class="f-top"><span>01</span><span>1st place · CogCoVi #11</span></p>
+                                <h3>CalT</h3>
+                                <p class="f-sub">AI-powered nutrition tracker</p>
+                                <p class="f-kicker">Open source · Android<span class="f-hint">flip ↻</span></p>
+                            </div>
                         </div>
                         <div class="flip-back">
                             <h3>CalT</h3>
@@ -378,15 +510,25 @@
                         </div>
                     </div>
                 </article>
-                <article class="flip reveal" tabindex="0" style="--c: #CFE3FB; --c2: #F3F8FF">
+                <article class="flip reveal" tabindex="0" style="--c: #E3E8ED; --c2: #EEF1F4">
                     <div class="flip-inner">
                         <div class="flip-front">
-                            <span class="f-badge">Junction 2026</span>
-                            <svg class="f-icon" viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 54 H56"/><path d="M12 54 V30 H24 V54"/><path d="M24 54 V16 H38 V54"/><path d="M38 54 V24 H52 V54"/><path d="M29 22 h4 M29 30 h4 M29 38 h4 M16 36 h4 M16 44 h4 M43 30 h4 M43 38 h4"/><circle cx="48" cy="12" r="4"/></svg>
-                            <h3>StartupCity</h3>
-                            <p class="f-sub">AI-powered 3D startup explorer</p>
-                            <p class="f-kicker">Web · 3D · Helsinki</p>
-                            <span class="f-hint">↻</span>
+                            <div class="f-stage">
+                            <svg class="f-art" viewBox="0 0 200 200" aria-hidden="true">
+                                <rect x="12" y="18" width="176" height="164" rx="10" class="win"/>
+                                <path d="M12 28 A10 10 0 0 1 22 18 H178 A10 10 0 0 1 188 28 V36 H12Z" class="win-bar"/>
+                                <circle cx="24" cy="27" r="2.6" class="dot"/><circle cx="33" cy="27" r="2.6" class="dot"/><circle cx="42" cy="27" r="2.6" class="dot"/>
+                                <rect x="60" y="23" width="96" height="8" rx="4" class="url"/>
+                                <g transform="translate(0 30)"><path d="M87 64.5 L100 71.0 L100 91.0 L87 84.5Z" class="iso-l"/><path d="M113 64.5 L100 71.0 L100 91.0 L113 84.5Z" class="iso-r"/><path d="M100 58.0 L113 64.5 L100 71.0 L87 64.5Z" class="iso-t"/><path d="M74 49.0 L87 55.5 L87 97.5 L74 91.0Z" class="iso-l"/><path d="M100 49.0 L87 55.5 L87 97.5 L100 91.0Z" class="iso-r"/><path d="M87 42.5 L100 49.0 L87 55.5 L74 49.0Z" class="iso-t"/><path d="M100 57.0 L113 63.5 L113 97.5 L100 91.0Z" class="iso-l"/><path d="M126 57.0 L113 63.5 L113 97.5 L126 91.0Z" class="iso-r"/><path d="M113 50.5 L126 57.0 L113 63.5 L100 57.0Z" class="iso-t"/><path d="M61 81.5 L74 88.0 L74 104.0 L61 97.5Z" class="iso-l"/><path d="M87 81.5 L74 88.0 L74 104.0 L87 97.5Z" class="iso-r"/><path d="M74 75.0 L87 81.5 L74 88.0 L61 81.5Z" class="iso-t"/><path d="M87 79.5 L100 86.0 L100 104.0 L87 97.5Z" class="iso-l"/><path d="M113 79.5 L100 86.0 L100 104.0 L113 97.5Z" class="iso-r"/><path d="M100 73.0 L113 79.5 L100 86.0 L87 79.5Z" class="iso-t"/><path d="M113 83.5 L126 90.0 L126 104.0 L113 97.5Z" class="iso-l"/><path d="M139 83.5 L126 90.0 L126 104.0 L139 97.5Z" class="iso-r"/><path d="M126 77.0 L139 83.5 L126 90.0 L113 83.5Z" class="iso-t"/><path d="M48 80.0 L61 86.5 L61 110.5 L48 104.0Z" class="iso-l"/><path d="M74 80.0 L61 86.5 L61 110.5 L74 104.0Z" class="iso-r"/><path d="M61 73.5 L74 80.0 L61 86.5 L48 80.0Z" class="iso-t"/><path d="M74 74.0 L87 80.5 L87 110.5 L74 104.0Z" class="iso-l"/><path d="M100 74.0 L87 80.5 L87 110.5 L100 104.0Z" class="iso-r"/><path d="M87 67.5 L100 74.0 L87 80.5 L74 74.0Z" class="iso-t"/><path d="M100 48.0 L113 54.5 L113 110.5 L100 104.0Z" class="iso-l"/><path d="M126 48.0 L113 54.5 L113 110.5 L126 104.0Z" class="iso-r"/><path d="M113 41.5 L126 48.0 L113 54.5 L100 48.0Z" class="iso-t"/><path d="M126 78.0 L139 84.5 L139 110.5 L126 104.0Z" class="iso-l"/><path d="M152 78.0 L139 84.5 L139 110.5 L152 104.0Z" class="iso-r"/><path d="M139 71.5 L152 78.0 L139 84.5 L126 78.0Z" class="iso-t"/><path d="M61 98.5 L74 105.0 L74 117.0 L61 110.5Z" class="iso-l"/><path d="M87 98.5 L74 105.0 L74 117.0 L87 110.5Z" class="iso-r"/><path d="M74 92.0 L87 98.5 L74 105.0 L61 98.5Z" class="iso-t"/><path d="M87 86.5 L100 93.0 L100 117.0 L87 110.5Z" class="iso-l"/><path d="M113 86.5 L100 93.0 L100 117.0 L113 110.5Z" class="iso-r"/><path d="M100 80.0 L113 86.5 L100 93.0 L87 86.5Z" class="iso-t"/><path d="M113 88.5 L126 95.0 L126 117.0 L113 110.5Z" class="iso-l"/><path d="M139 88.5 L126 95.0 L126 117.0 L139 110.5Z" class="iso-r"/><path d="M126 82.0 L139 88.5 L126 95.0 L113 88.5Z" class="iso-t"/><path d="M74 89.0 L87 95.5 L87 123.5 L74 117.0Z" class="iso-l"/><path d="M100 89.0 L87 95.5 L87 123.5 L100 117.0Z" class="iso-r"/><path d="M87 82.5 L100 89.0 L87 95.5 L74 89.0Z" class="iso-t"/><path d="M100 79.0 L113 85.5 L113 123.5 L100 117.0Z" class="iso-l"/><path d="M126 79.0 L113 85.5 L113 123.5 L126 117.0Z" class="iso-r"/><path d="M113 72.5 L126 79.0 L113 85.5 L100 79.0Z" class="iso-t"/><path d="M87 107.5 L100 114.0 L100 130.0 L87 123.5Z" class="iso-l"/><path d="M113 107.5 L100 114.0 L100 130.0 L113 123.5Z" class="iso-r"/><path d="M100 101.0 L113 107.5 L100 114.0 L87 107.5Z" class="iso-t"/><g transform="translate(113.0 44.0)"><g class="pin"><path d="M0 0 C-5 -6 -6 -9 -6 -11 A6 6 0 0 1 6 -11 C6 -9 5 -6 0 0Z"/><circle cy="-11" r="2.2" fill="#fff"/></g></g><g transform="translate(87.0 45.0)"><g class="pin"><path d="M0 0 C-5 -6 -6 -9 -6 -11 A6 6 0 0 1 6 -11 C6 -9 5 -6 0 0Z"/><circle cy="-11" r="2.2" fill="#fff"/></g></g><g transform="translate(113.0 75.0)"><g class="pin"><path d="M0 0 C-5 -6 -6 -9 -6 -11 A6 6 0 0 1 6 -11 C6 -9 5 -6 0 0Z"/><circle cy="-11" r="2.2" fill="#fff"/></g></g>
+                                <g transform="translate(125.0 18.0)"><rect width="62" height="18" rx="9" class="bubble"/><text x="31" y="12.2" class="bubble-t">143 startups</text></g></g>
+                            </svg>
+                            </div>
+                            <div class="f-body">
+                                <p class="f-top"><span>02</span><span>Junction 2026 · Helsinki</span></p>
+                                <h3>StartupCity</h3>
+                                <p class="f-sub">AI-powered 3D startup explorer</p>
+                                <p class="f-kicker">Web · 3D<span class="f-hint">flip ↻</span></p>
+                            </div>
                         </div>
                         <div class="flip-back">
                             <h3>StartupCity</h3>
@@ -404,10 +546,22 @@
         </section>
 
         <!-- ============ PLAYGROUND ============ -->
+        <!-- ============ SKILLS ============ -->
+        <section id="skills" class="section">
+            <div class="sec-head reveal">
+                <p class="kicker">04 · Skills</p>
+                <h2>A map of <em>what I work with</em></h2>
+            </div>
+            <div class="smap reveal" aria-label="Skills grouped by area">
+                <svg aria-hidden="true"><g class="wires"></g></svg>
+            </div>
+            <p class="smap-info" aria-live="polite">Hover a skill to see where I used it. Hover a region to light up its tools.</p>
+        </section>
+
         <section id="playground" class="section">
             <div class="sec-head reveal">
-                <p class="kicker">04 · Playground</p>
-                <h2>Hackathons &amp; <em>happy accidents</em></h2>
+                <p class="kicker">05 · Playground</p>
+                <h2>Hackathons &amp; <em>moments</em></h2>
                 <p class="sec-sub">A messy desk of memories. Drag things around, click a photo to open it.</p>
             </div>
             <div class="board reveal" aria-label="Collage of hackathon photos and notes; items can be dragged">
@@ -420,7 +574,7 @@
                     <img class="tall" src="assets/hackathons/junction-banner.webp" alt="Team StartupCity at Junction 2026" draggable="false" loading="lazy">
                     <figcaption><b>Junction 2026</b> · Helsinki</figcaption>
                 </figure>
-                <div class="item note" style="--x: 46%; --y: 8%; --r: -3deg; --w: 220px; --c: #FFF1B8">
+                <div class="item note" style="--x: 46%; --y: 8%; --r: -3deg; --w: 220px; --c: #F5EBC2">
                     <p class="note-t">Agent on a Leash</p>
                     <p>AI-agent payment authorization with natural-language policies and explainable decisions.</p>
                     <span class="note-f">Swiss AI Weeks · Zurich</span>
@@ -433,7 +587,7 @@
                     <img src="assets/hackathons/music-team.webp" alt="Team MoveChestra in the Austrian Alps" draggable="false" loading="lazy">
                     <figcaption><b>Music &amp; AI</b> · Austrian Alps</figcaption>
                 </figure>
-                <div class="item note" style="--x: 31%; --y: 56%; --r: 4deg; --w: 210px; --c: #FDE0EA">
+                <div class="item note" style="--x: 31%; --y: 56%; --r: 4deg; --w: 210px; --c: #F3ECEA">
                     <p class="note-t">MoveChestra</p>
                     <p>A webcam app that turns body movement into live music.</p>
                     <span class="note-f">Music &amp; AI Hackathon</span>
@@ -458,19 +612,10 @@
                     <img src="assets/portrait-oneline.webp" alt="One-line sketch portrait of Ishi Vijayvergiya with glasses and long wavy hair" width="640" height="959">
                 </div>
                 <div class="about-text">
-                    <p class="kicker">05 · About</p>
+                    <p class="kicker">06 · About</p>
                     <h2>A little <em>about me</em></h2>
                     <p>I'm an AI engineer who loves the space between research and real products. I've built MLOps pipelines for cars, GenAI tools for communications teams, data platforms for pharma and depth perception for prosthetics. Now I help a whole company discover and adopt AI at Siemens Healthineers.</p>
                     <p>Off the clock you'll find me painting, hiking, on a badminton court, singing, or halfway through a slice-of-life anime.</p>
-                    <h3 class="mini">Skills &amp; tools</h3>
-                    <dl class="skills">
-                        <div><dt>GenAI &amp; LLMs</dt><dd>Agentic AI · RAG · LangChain · Prompt Engineering · LLM Fine-tuning · LoRA · VLMs · Multimodal AI · Google ADK · Gemini</dd></div>
-                        <div><dt>ML &amp; Vision</dt><dd>PyTorch · TensorFlow · scikit-learn · Transformers · Depth Estimation · Image Segmentation · OpenCV · NLP</dd></div>
-                        <div><dt>MLOps &amp; Cloud</dt><dd>Azure Databricks · AWS · Snowflake · MLflow · Docker · CI/CD · GitHub Actions · Azure Data Factory · HPC</dd></div>
-                        <div><dt>Programming</dt><dd>Python · SQL · PySpark · pandas · NumPy · FastAPI · Flutter · React · TypeScript</dd></div>
-                        <div><dt>Consulting</dt><dd>Requirements Gathering · Stakeholder Management · Solution Architecture · AI Governance</dd></div>
-                        <div><dt>Languages</dt><dd>English (C1) · German (A2)</dd></div>
-                    </dl>
                     <h3 class="mini">Education</h3>
                     <ul class="edu">
                         <li><b>M.Sc. Autonomy Technologies</b><span>FAU Erlangen-Nürnberg · 2026</span></li>
@@ -493,7 +638,7 @@
     </main>
 
     <footer>
-        <p>Ishi Vijayvergiya © 2026 · designed &amp; coded with care and cherry blossoms ✿</p>
+        <p>© 2026 Ishi Vijayvergiya</p>
     </footer>
 
     <dialog class="lightbox" aria-label="Photo viewer">
@@ -519,21 +664,40 @@
         });
         syncRoom();
 
-        /* room: seasons, tooltips, lamp, cat eyes, parallax */
+        /* room: vision lens, tooltips, lamp, cat eyes, parallax */
         const wrap = document.querySelector('.scene-wrap');
         const svg = wrap.querySelector('.scene');
-        const seasonBtns = [...document.querySelectorAll('.seasons button')];
-        seasonBtns.forEach(b => b.addEventListener('click', () => {
-            wrap.dataset.season = b.dataset.season;
-            seasonBtns.forEach(x => x.setAttribute('aria-checked', x === b));
+        const DIST = { 1: '0.6 m', 2: '0.9 m', 3: '1.8 m', 4: '2.4 m', 5: '6 m', 6: '400 m', 7: '3 km', 8: 'far, far away' };
+        const CONF = { sky: .99, terrain: .94, building: .91, vehicle: .88, plant: .93, wall: .98, floor: .97, window: .95, furniture: .96, animal: .97, books: .90, electronics: .95, decor: .82 };
+        const NOTES = {
+            rgb: '',
+            depth: 'Monocular depth, the way my thesis model estimates it: warm is near, cool is far. Hover to read distances.',
+            seg: 'Every pixel gets a class. Hover anything to see its label and confidence.'
+        };
+        const lensBtns = [...document.querySelectorAll('.lens-pick button')], lensNote = document.querySelector('.lens-note');
+        lensBtns.forEach(b => b.addEventListener('click', () => {
+            if (wrap.dataset.view === b.dataset.view) return;
+            wrap.dataset.view = b.dataset.view;
+            lensBtns.forEach(x => x.setAttribute('aria-checked', x === b));
+            lensNote.textContent = NOTES[b.dataset.view];
+            wrap.classList.remove('scanning'); void wrap.offsetWidth; wrap.classList.add('scanning');
         }));
+        const tipText = el => {
+            const v = wrap.dataset.view;
+            if (v === 'depth') return `≈ ${DIST[el.dataset.z] || '?'} · ${el.dataset.tip}`;
+            if (v === 'seg') return `${el.dataset.seg} ${(CONF[el.dataset.seg] || .9).toFixed(2)} · ${el.dataset.tip}`;
+            return el.dataset.tip;
+        };
         const tip = wrap.querySelector('.scene-tip');
         const hots = [...svg.querySelectorAll('.hot')];
         function showTip(el) {
-            tip.textContent = el.dataset.tip;
+            tip.textContent = tipText(el);
             const b = el.getBoundingClientRect(), w = wrap.getBoundingClientRect();
             tip.style.left = Math.max(120, Math.min(w.width - 120, b.left - w.left + b.width / 2)) + 'px';
-            tip.style.top = Math.max(56, b.top - w.top - 8) + 'px';
+            tip.classList.add('measure'); const th = tip.offsetHeight; tip.classList.remove('measure');
+            const above = b.top - w.top - 10 >= th;
+            tip.classList.toggle('below', !above);
+            tip.style.top = (above ? b.top - w.top - 8 : b.bottom - w.top + 8) + 'px';
             tip.classList.add('show');
             hots.forEach(h => h.classList.toggle('active', h === el));
             wrap.classList.add('touched');
@@ -565,19 +729,209 @@
         }
         (function loop() { if (!reduceMotion) roomFrame(); requestAnimationFrame(loop); })();
 
-        /* experience tabs */
-        const tabs = [...document.querySelectorAll('.j-tabs [role=tab]')];
-        function pick(t) {
-            tabs.forEach(x => { const on = x === t; x.setAttribute('aria-selected', on); x.tabIndex = on ? 0 : -1;
-                document.getElementById(x.getAttribute('aria-controls')).hidden = !on; });
-        }
-        tabs.forEach((t, k) => {
-            t.addEventListener('click', () => pick(t));
-            t.addEventListener('keydown', e => {
-                const d = { ArrowDown: 1, ArrowRight: 1, ArrowUp: -1, ArrowLeft: -1 }[e.key];
-                if (d) { e.preventDefault(); const n = tabs[(k + d + tabs.length) % tabs.length]; pick(n); n.focus(); }
-            });
+        /* experience: train line */
+        const STATIONS = [
+            { x: 60, cls: 'in', yr: '2020', org: 'TCS', city: 'Ahmedabad', c: '#F4DACE', panel: 'job-6' },
+            { x: 250, cls: 'in', yr: '2022', org: 'ZS Associates', city: 'Pune', c: '#F4DACE', panel: 'job-5' },
+            { x: 400, cls: 'edu', yr: '2023', org: 'FAU Erlangen', city: 'Erlangen', c: '#E8DCD7', panel: 'job-edu' },
+            { x: 530, cls: 'de', yr: '2024', org: 'Surgical Planning Lab', city: 'Erlangen', c: '#D5E4F5', panel: 'job-4' },
+            { x: 640, cls: 'de', yr: '2024', org: 'Fraunhofer IIS', city: 'Erlangen', c: '#EFE0B2', panel: 'job-3' },
+            { x: 750, cls: 'de', yr: '2025', org: 'Mercedes-Benz', city: 'Stuttgart', c: '#D1E7DC', panel: 'job-2' },
+            { x: 860, cls: 'de', yr: '2025', org: 'Siemens Healthineers', city: 'Erlangen', c: '#E3E6EB', panel: 'job-1' },
+            { x: 950, cls: 'de', yr: 'now', org: 'AI Engineer', city: 'Erlangen', c: '#E8DCD7', panel: 'job-0' },
+        ];
+        const svgNS = 'http://www.w3.org/2000/svg';
+        const route = document.getElementById('route'), total = route.getTotalLength();
+        const flyStart = (() => { const p = document.querySelector('.ln-in'); return p.getTotalLength(); })();
+        const flyEnd = flyStart + document.querySelector('.ln-fly').getTotalLength();
+        // find route length for each station's x
+        const lenAtX = x => { let best = 0, bd = 1e9; for (let l = 0; l <= total; l += 2) { const d = Math.abs(route.getPointAtLength(l).x - x); if (d < bd) { bd = d; best = l; } } return best; };
+        const gSt = document.querySelector('.stations'), mover = document.querySelector('.mover');
+        const train = mover.querySelector('.train'), plane = mover.querySelector('.plane'), ticket = document.querySelector('.ticket');
+        STATIONS.forEach((s, i) => {
+            s.len = lenAtX(s.x); const p = route.getPointAtLength(s.len); s.p = p;
+            const up = i % 2 === 0;
+            const g = document.createElementNS(svgNS, 'g');
+            g.setAttribute('class', `st ${s.cls}`); g.setAttribute('role', 'tab'); g.setAttribute('tabindex', i === STATIONS.length - 1 ? 0 : -1);
+            g.setAttribute('aria-label', `${s.yr}, ${s.org}, ${s.city}`); g.setAttribute('aria-controls', s.panel);
+            g.innerHTML = `<rect x="${p.x - 50}" y="${up ? p.y - 60 : p.y - 16}" width="100" height="76" fill="transparent"/><circle cx="${p.x}" cy="${p.y}" r="9"/>` +
+                `<text class="org" x="${p.x}" y="${up ? p.y - 26 : p.y + 36}">${s.org}</text>` +
+                `<text class="yr" x="${p.x}" y="${up ? p.y - 44 : p.y + 52}">${s.yr.toUpperCase()} · ${s.city.toUpperCase()}</text>`;
+            g.addEventListener('click', () => go(i));
+            gSt.appendChild(g); s.el = g;
         });
+        let at = STATIONS.length - 1, pos = STATIONS[at].len, anim;
+        function place(l) {
+            const a = route.getPointAtLength(Math.max(0, l - 1)), b = route.getPointAtLength(Math.min(total, l + 1)), p = route.getPointAtLength(l);
+            const ang = Math.atan2(b.y - a.y, b.x - a.x) * 180 / Math.PI;
+            const flying = l > flyStart + 6 && l < flyEnd - 6;
+            train.setAttribute('opacity', flying ? 0 : 1); plane.setAttribute('opacity', flying ? 1 : 0);
+            mover.setAttribute('transform', `translate(${p.x} ${p.y - (flying ? 0 : 0)}) rotate(${ang})`);
+        }
+        const stub = document.querySelector('.ticket .stub');
+        function render(i) {
+            const s = STATIONS[i];
+            STATIONS.forEach((x, k) => { x.el.setAttribute('aria-selected', k === i); x.el.setAttribute('tabindex', k === i ? 0 : -1); });
+            document.querySelectorAll('.ticket .j-panel').forEach(p => { p.hidden = p.id !== s.panel; });
+            document.querySelector('.ticket').style.setProperty('--c', s.c);
+            stub.children[0].textContent = s.cls === 'edu' ? 'transfer' : 'station ' + (i + 1);
+            stub.children[1].textContent = s.yr; stub.children[2].textContent = s.city;
+            const t = document.querySelector('.ticket'); t.classList.remove('swap'); void t.offsetWidth; t.classList.add('swap');
+        }
+        function go(i) {
+            i = Math.max(0, Math.min(STATIONS.length - 1, i));
+            at = i; render(i);
+            const from = pos, to = STATIONS[i].len, dur = reduceMotion ? 0 : Math.min(2200, 500 + Math.abs(to - from) * 1.6), t0 = performance.now();
+            cancelAnimationFrame(anim);
+            const ease = t => t < .5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2;
+            (function step(now) {
+                const t = dur ? Math.min(1, (now - t0) / dur) : 1;
+                pos = from + (to - from) * ease(t); place(pos);
+                const sc = document.querySelector('.metro-scroll'); if (sc.scrollWidth > sc.clientWidth) {
+                    const px = route.getPointAtLength(pos).x / 1000 * sc.scrollWidth; sc.scrollLeft = px - sc.clientWidth / 2; }
+                if (t < 1) anim = requestAnimationFrame(step);
+            })(t0);
+        }
+        document.querySelector('.metro-svg').addEventListener('keydown', e => {
+            const d = { ArrowRight: 1, ArrowLeft: -1 }[e.key];
+            if (d) { e.preventDefault(); go(at + d); STATIONS[at].el.focus(); }
+        });
+        place(pos); render(at);
+        // ride the whole line once when it scrolls into view
+        let rode = false;
+        new IntersectionObserver(es => es.forEach(e => {
+            if (e.isIntersecting && !rode) { rode = true; pos = 0; place(0); go(STATIONS.length - 1); }
+        }), { threshold: .5 }).observe(document.querySelector('.metro'));
+
+        /* ---------------- skills map ---------------- */
+        const AREAS = [
+            { name: 'GenAI & LLMs', x: 24, y: 27, mx: 30, my: 18, c: '#E8DCD7' },
+            { name: 'ML & Vision', x: 74, y: 26, mx: 72, my: 20, c: '#E3E6EB' },
+            { name: 'MLOps & Cloud', x: 70, y: 74, mx: 70, my: 62, c: '#D1E7DC' },
+            { name: 'Code', x: 25, y: 74, mx: 30, my: 62, c: '#EFE0B2' },
+            { name: 'Consulting', x: 48, y: 51, mx: 50, my: 42, c: '#F4DACE' },
+        ];
+        const W = {
+            tcs: 'TCS', zs: 'ZS Associates', spl: 'Surgical Planning Lab', fr: 'Fraunhofer IIS', mb: 'Mercedes-Benz', shw: 'Siemens Healthineers (working student)',
+            sh: 'Siemens Healthineers (AI Engineer)', th: 'my thesis', hk: 'hackathons', pr: 'side projects'
+        };
+        const SK = [
+            ['Agentic AI', 0, 'sh hk'], ['RAG', 0, 'mb hk'], ['LangChain', 0, 'hk pr'], ['Prompt engineering', 0, 'mb sh'], ['LoRA fine-tuning', 0, 'hk'],
+            ['VLMs', 0, 'pr hk'], ['Gemini', 0, 'pr hk'], ['Google ADK', 0, 'hk'], ['Multimodal AI', 0, 'pr hk'],
+            ['PyTorch', 1, 'th spl fr'], ['TensorFlow', 1, 'fr'], ['Depth estimation', 1, 'th'], ['Segmentation', 1, 'spl th'], ['OpenCV', 1, 'fr th'],
+            ['Transformers', 1, 'th mb'], ['scikit-learn', 1, 'mb zs'], ['Image quality', 1, 'fr'], ['NLP', 1, 'shw mb'],
+            ['Azure Databricks', 2, 'mb zs'], ['MLflow', 2, 'mb'], ['Docker', 2, 'mb sh'], ['AWS', 2, 'tcs'], ['Snowflake', 2, 'shw'], ['CI/CD', 2, 'mb tcs'],
+            ['Azure Data Factory', 2, 'zs'], ['HPC', 2, 'sh th'], ['GitHub Actions', 2, 'pr'],
+            ['Python', 3, 'tcs zs spl fr mb shw sh th'], ['SQL', 3, 'tcs zs shw'], ['PySpark', 3, 'tcs zs mb'], ['FastAPI', 3, 'mb shw'], ['pandas', 3, 'zs mb th'],
+            ['React', 3, 'pr'], ['TypeScript', 3, 'pr'], ['Flutter', 3, 'pr'],
+            ['Requirements', 4, 'zs tcs'], ['Stakeholders', 4, 'zs sh'], ['Solution architecture', 4, 'tcs mb sh'], ['AI governance', 4, 'mb'],
+        ];
+        const map = document.querySelector('.smap'), wires = map.querySelector('.wires'), info = document.querySelector('.smap-info');
+        const defaultInfo = info.innerHTML;
+        const mobile = () => map.clientWidth < 600;
+        AREAS.forEach((a, k) => {
+            const blob = document.createElement('div'); blob.className = 'blob';
+            blob.style.cssText = `background:${a.c};width:300px;height:220px`; a.blob = blob; map.appendChild(blob);
+            const lab = document.createElement('button'); lab.className = 'area'; lab.textContent = a.name; a.lab = lab; map.appendChild(lab);
+            lab.addEventListener('pointerenter', () => focusArea(k)); lab.addEventListener('focus', () => focusArea(k));
+            lab.addEventListener('pointerleave', clear); lab.addEventListener('blur', clear);
+        });
+        // golden-angle spiral around each area centre for a hand-placed feel
+        const nodes = SK.map(([name, a, where], i) => {
+            const el = document.createElement('span'); el.className = 'sk'; el.textContent = name; el.style.setProperty('--c', AREAS[a].c.replace(/^#/, '#'));
+            el.style.setProperty('--c', ['#C9AFA6', '#A9B3C1', '#6BA78A', '#C3A050', '#D59972'][a]);
+            el.tabIndex = 0; map.appendChild(el);
+            const n = { el, a, where: where.split(' '), k: SK.filter((s, j) => s[1] === a && j < i).length, ox: 0, oy: 0, vx: 0, vy: 0 };
+            el.addEventListener('pointerenter', () => focusSkill(n)); el.addEventListener('focus', () => focusSkill(n));
+            el.addEventListener('pointerleave', clear); el.addEventListener('blur', clear);
+            return n;
+        });
+        function layout() {
+            const w = map.clientWidth, h = map.clientHeight, m = mobile();
+            AREAS.forEach(a => { a.cx = a.x / 100 * w; a.cy = a.y / 100 * h; });
+            if (m) { // stack areas vertically on phones
+                AREAS.forEach((a, k) => { a.cx = w / 2; a.cy = h * (0.1 + k * 0.2); });
+            }
+            AREAS.forEach(a => { a.blob.style.left = a.cx + 'px'; a.blob.style.top = a.cy + 'px'; a.lab.style.left = a.cx + 'px'; a.lab.style.top = a.cy + 'px'; });
+            nodes.forEach(n => {
+                const A = AREAS[n.a], ang = n.k * 2.39996 + n.a, r = (m ? 46 : 62) + n.k * (m ? 6 : 9);
+                n.hx = A.cx + Math.cos(ang) * r * (m ? 1.8 : 1.35); n.hy = A.cy + Math.sin(ang) * r * (m ? .55 : .8);
+                n.hx = Math.max(60, Math.min(w - 60, n.hx)); n.hy = Math.max(18, Math.min(h - 18, n.hy));
+                n.w = n.el.offsetWidth + 10; n.h = n.el.offsetHeight + 8;
+            });
+            const labels = AREAS.map(a => ({ hx: a.cx, hy: a.cy, w: a.lab.offsetWidth + 16, h: a.lab.offsetHeight + 10, fixed: true }));
+            const all = nodes.concat(labels);
+            for (let it = 0; it < 160; it++) {
+                for (let i = 0; i < all.length; i++) for (let j = i + 1; j < all.length; j++) {
+                    const A = all[i], B = all[j], ox = (A.w + B.w) / 2 - Math.abs(A.hx - B.hx), oy = (A.h + B.h) / 2 - Math.abs(A.hy - B.hy);
+                    if (ox <= 0 || oy <= 0) continue;
+                    const sx = Math.sign(A.hx - B.hx) || 1, sy = Math.sign(A.hy - B.hy) || 1, k = A.fixed || B.fixed ? 1 : .5;
+                    const moveX = ox < oy * 2.5, amt = moveX ? ox : oy;
+                    [[A, 1], [B, -1]].forEach(([N, d]) => { if (N.fixed) return; if (moveX) N.hx += sx * d * amt * k; else N.hy += sy * d * amt * k; });
+                }
+                nodes.forEach(n => { n.hx = Math.max(n.w / 2 + 6, Math.min(w - n.w / 2 - 6, n.hx)); n.hy = Math.max(n.h / 2 + 6, Math.min(h - n.h / 2 - 6, n.hy)); });
+            }
+        }
+        layout(); addEventListener('resize', layout); document.fonts.ready.then(layout);
+        const ptr = { x: -1e4, y: -1e4 };
+        map.addEventListener('pointermove', e => { const r = map.getBoundingClientRect(); ptr.x = e.clientX - r.left; ptr.y = e.clientY - r.top; });
+        map.addEventListener('pointerleave', () => { ptr.x = ptr.y = -1e4; });
+        let t = 0, active = null;
+        (function tick() {
+            t += .012;
+            nodes.forEach((n, i) => {
+                const fx = n.hx + Math.sin(t + i) * 3, fy = n.hy + Math.cos(t * 1.3 + i * .7) * 3;
+                const x = fx + n.ox, y = fy + n.oy, dx = x - ptr.x, dy = y - ptr.y, d = Math.hypot(dx, dy);
+                const held = active && active.type === 'skill' && active.n === n;
+                if (!reduceMotion && !held && d > 45 && d < 120) { const f = (120 - d) / 75 * 1.4; n.vx += dx / (d || 1) * f; n.vy += dy / (d || 1) * f; }
+                n.vx += -n.ox * .06; n.vy += -n.oy * .06; n.vx *= .78; n.vy *= .78; n.ox += n.vx; n.oy += n.vy;
+                n.x = (reduceMotion ? n.hx : fx) + n.ox; n.y = (reduceMotion ? n.hy : fy) + n.oy;
+                n.el.style.transform = `translate(${n.x}px, ${n.y}px) translate(-50%, -50%)`;
+            });
+            drawWires();
+            requestAnimationFrame(tick);
+        })();
+        function drawWires() {
+            let s = '';
+            if (active && active.type === 'area') nodes.filter(n => n.a === active.k).forEach(n => { s += `<line class="wire" x1="${AREAS[n.a].cx}" y1="${AREAS[n.a].cy}" x2="${n.x}" y2="${n.y}"/>`; });
+            if (active && active.type === 'skill') nodes.filter(n => n !== active.n && n.where.some(w => active.n.where.includes(w))).forEach(n => { s += `<line class="wire" x1="${active.n.x}" y1="${active.n.y}" x2="${n.x}" y2="${n.y}"/>`; });
+            wires.innerHTML = s;
+        }
+        function focusArea(k) { active = { type: 'area', k }; map.classList.add('focus'); nodes.forEach(n => n.el.classList.toggle('on', n.a === k));
+            info.innerHTML = `<b>${AREAS[k].name}</b>: ${nodes.filter(n => n.a === k).length} tools I reach for`; }
+        function focusSkill(n) { active = { type: 'skill', n }; map.classList.add('focus');
+            nodes.forEach(m => m.el.classList.toggle('on', m === n || m.where.some(w => n.where.includes(w))));
+            info.innerHTML = `<b>${n.el.textContent}</b>, used at ${n.where.map(w => W[w]).join(', ')}. Lines show tools I used alongside it.`; }
+        function clear() { active = null; map.classList.remove('focus'); nodes.forEach(n => n.el.classList.remove('on')); info.innerHTML = defaultInfo; }
+
+        /* thesis: prosthesis point-of-view stepper */
+        (() => {
+            const viz = document.querySelector('.r-viz'), lis = [...document.querySelectorAll('.r-steps li')], btns = [...viz.querySelectorAll('.pv-tabs button')];
+            const num = viz.querySelector('.pv-stat b'), what = viz.querySelector('.pv-what'), sub = viz.querySelector('.pv-sub'), delta = viz.querySelector('.pv-delta'), badge = viz.querySelector('.pv-badge');
+            const ST = {
+                1: [0.160, 'AbsRel depth error', 'best of 4 zero-shot models', '', 'zero-shot depth'],
+                2: [0.080, 'AbsRel depth error', 'after fine-tuning Marigold (full + LoRA)', '−50%', 'fine-tuned depth'],
+                3: [0.920, 'IoU, walkable area', 'best of 18 VLM + segmentation setups', '', 'walkable area'],
+            };
+            let cur = 0.160, auto, raf;
+            function set(n) {
+                viz.dataset.step = n; const [v, w, s, d, b] = ST[n];
+                btns.forEach(x => x.setAttribute('aria-selected', x.dataset.step == n));
+                lis.forEach(x => x.classList.toggle('on', x.dataset.step == n));
+                what.textContent = w; sub.textContent = s; delta.textContent = d; badge.textContent = b;
+                const from = cur, t0 = performance.now(); cancelAnimationFrame(raf);
+                (function step(now) { const t = Math.min(1, (now - t0) / 650), e = 1 - Math.pow(1 - t, 3);
+                    cur = from + (v - from) * e; num.textContent = cur.toFixed(3); if (t < 1) raf = requestAnimationFrame(step); })(t0);
+            }
+            const pickUser = n => { clearInterval(auto); set(n); };
+            btns.forEach(b => b.addEventListener('click', () => pickUser(+b.dataset.step)));
+            lis.forEach(l => l.addEventListener('click', () => pickUser(+l.dataset.step)));
+            btns.forEach((b, k) => b.addEventListener('keydown', e => { const d = { ArrowRight: 1, ArrowLeft: -1 }[e.key];
+                if (d) { e.preventDefault(); const nb = btns[(k + d + 3) % 3]; nb.focus(); pickUser(+nb.dataset.step); } }));
+            set(1);
+            if (!reduceMotion) new IntersectionObserver((es, o) => es.forEach(e => { if (e.isIntersecting) { o.disconnect();
+                let n = 1; auto = setInterval(() => { n = n % 3 + 1; set(n); }, 3600); } }), { threshold: .5 }).observe(viz);
+        })();
 
         /* flip cards */
         document.querySelectorAll('.flip').forEach(c => {
