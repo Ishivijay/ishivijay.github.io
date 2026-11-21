@@ -3,387 +3,632 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Ishi Vijayvergiya - Data and AI Engineer with 5+ years of experience delivering AI/ML solutions across healthcare, automotive, and pharmaceutical sectors.">
-    <title>Ishi Vijayvergiya | Data & AI Engineer</title>
-    <link rel="stylesheet" href="style.css">
+    <meta name="description" content="Ishi Vijayvergiya — AI Engineer at Siemens Healthineers in Erlangen. 5+ years building AI/ML across healthcare, automotive and pharma; research in monocular depth estimation for prosthetics.">
+    <title>Ishi Vijayvergiya · AI Engineer</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='46' fill='%23F6C9D8'/><text x='50' y='68' font-size='56' text-anchor='middle' font-family='Georgia' font-style='italic' fill='%232B2340'>i</text></svg>">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..700,50;1,9..144,300..700,50&family=Outfit:wght@300;400;500;600&family=Caveat:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script>
+        try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+    </script>
 </head>
 <body>
-    <header>
-        <div class="container">
-            <a href="#" class="logo">ishi.</a>
-            <nav>
-                <a href="#work">work</a>
-                <a href="#projects">projects</a>
-                <a href="#about">about</a>
-                <a href="#contact">contact</a>
-            </nav>
-            <button class="theme-toggle" aria-label="Toggle theme">
-                <span class="sun">☀</span>
-                <span class="moon">☾</span>
-            </button>
-        </div>
+    <header class="nav">
+        <a href="#top" class="logo">Ishi <span>~</span></a>
+        <nav>
+            <a href="#work">Work</a>
+            <a href="#research">Research</a>
+            <a href="#projects">Projects</a>
+            <a href="#playground">Playground</a>
+            <a href="#about">About</a>
+            <a href="#connect">Connect</a>
+        </nav>
+        <button class="theme-toggle" type="button" aria-label="Switch between light and dark mode"><span class="dot" aria-hidden="true"></span></button>
     </header>
 
-    <main>
-        <!-- Hero -->
+    <main id="top">
+        <!-- ============ HERO ============ -->
         <section class="hero">
-            <div class="container">
-                <div class="hero-content">
-                    <p class="hero-name">Ishi Vijayvergiya</p>
-                    <div class="hero-badge">
-                        <span class="pulse"></span>
-                        Open to full-time roles 
-                    </div>
-                    <h1>I build AI systems that work in production, not just in notebooks.</h1>
-                    <p class="hero-sub">
-                        Data & AI Engineer with 5+ years across healthcare, automotive, and pharma.
-                        Currently at Siemens Healthineers, finishing my Master's at FAU.
-                    </p>
-                    <div class="hero-tags">
-                        <span class="tag">MLOps</span>
-                        <span class="tag">LLMs</span>
-                        <span class="tag">Computer Vision</span>
-                        <span class="tag">Recommendation Systems</span>
-                        <span class="tag">RAG</span>
-                    </div>
+            <h1 class="intro">
+                Hi! I'm Ishi, an <span class="hl">AI Engineer</span> in Erlangen who turns
+                <em>research</em> into <s>notebooks</s> <span class="scribble-under">products people use</span>.
+            </h1>
+            <p class="intro-sub">5+ years across healthcare, automotive and pharma · currently at <b>Siemens Healthineers</b></p>
+
+            <figure class="room reveal">
+                <div class="scene-wrap" data-season="spring">
+                    <svg class="scene" viewBox="0 0 1000 560" role="img" aria-label="Ishi's illustrated room: a window onto a small town with a passing train, a cat on the windowsill, a desk with a laptop, lamp, mug and books, and a portrait on the wall. The view outside changes with the selected season.">
+                        <defs>
+                            <linearGradient id="skyg" x1="0" y1="0" x2="0" y2="1">
+                                <stop offset="0" class="sky1"/><stop offset=".55" class="sky2"/><stop offset="1" class="sky3"/>
+                            </linearGradient>
+                            <radialGradient id="lampglow"><stop offset="0" stop-color="#FFE7A8" stop-opacity=".85"/><stop offset="1" stop-color="#FFE7A8" stop-opacity="0"/></radialGradient>
+                            <radialGradient id="sunglow"><stop offset="0" stop-color="#FFF6DA" stop-opacity=".9"/><stop offset="1" stop-color="#FFF6DA" stop-opacity="0"/></radialGradient>
+                            <clipPath id="win"><rect x="307" y="47" width="386" height="276"/></clipPath>
+                            <clipPath id="screen"><rect x="436" y="304" width="128" height="84" rx="3"/></clipPath>
+                            <g id="sakura"><g fill="#F7C9D8"><circle cx="0" cy="-5" r="4.2"/><circle cx="4.8" cy="-1.6" r="4.2"/><circle cx="3" cy="4" r="4.2"/><circle cx="-3" cy="4" r="4.2"/><circle cx="-4.8" cy="-1.6" r="4.2"/></g><circle r="2" fill="#E58AA8"/></g>
+                            <path id="maple" d="M0 -9 L2 -4 L7 -6 L5 -1 L9 1 L4 2 L5 7 L0 4 L-5 7 L-4 2 L-9 1 L-5 -1 L-7 -6 L-2 -4Z"/>
+                        </defs>
+                        <rect width="1000" height="560" class="wall"/>
+                        <rect y="470" width="1000" height="90" class="floor"/>
+                        <ellipse cx="500" cy="522" rx="300" ry="28" class="rug"/>
+                        <ellipse cx="500" cy="522" rx="250" ry="20" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="3" stroke-dasharray="10 8"/>
+
+                        <g clip-path="url(#win)">
+                            <g class="layer" data-depth="-14">
+                                <rect x="270" y="10" width="460" height="350" fill="url(#skyg)"/>
+                                <g class="rstars"><circle cx="340" cy="80" r="1.6"/><circle cx="420" cy="62" r="1.2"/><circle cx="470" cy="110" r="1.8"/><circle cx="540" cy="72" r="1.3"/><circle cx="660" cy="95" r="1.5"/><circle cx="395" cy="140" r="1"/></g>
+                                <circle cx="590" cy="150" r="70" fill="url(#sunglow)" class="sunglow"/>
+                                <circle cx="590" cy="150" r="28" class="rsun"/>
+                                <g class="rcloud"><circle cx="350" cy="110" r="16"/><circle cx="372" cy="102" r="20"/><circle cx="396" cy="112" r="14"/><rect x="340" y="110" width="66" height="16" rx="8"/></g>
+                                <path class="fuji" d="M400 262 L480 196 Q500 182 520 196 L600 262Z"/>
+                                <path class="fuji-cap" d="M466 208 L480 196 Q500 182 520 196 L534 208 Q526 204 518 212 Q509 205 500 213 Q491 205 482 212 Q474 204 466 208Z"/>
+                                <path class="hill-far" d="M270 262 Q330 230 390 250 T510 244 T620 248 T730 236 V360 H270Z"/>
+                                <g class="rtown">
+                                    <rect x="330" y="236" width="22" height="50"/><rect x="356" y="250" width="16" height="36"/><rect x="392" y="226" width="26" height="60"/>
+                                    <rect x="560" y="240" width="20" height="46"/><rect x="584" y="228" width="28" height="58"/><rect x="640" y="246" width="18" height="40"/>
+                                    <g class="roofsnow"><rect x="330" y="233" width="22" height="4" rx="2"/><rect x="392" y="223" width="26" height="4" rx="2"/><rect x="584" y="225" width="28" height="4" rx="2"/><rect x="640" y="243" width="18" height="4" rx="2"/></g>
+                                    <g class="lit"><rect x="336" y="244" width="4" height="5"/><rect x="398" y="234" width="4" height="5"/><rect x="408" y="250" width="4" height="5"/><rect x="590" y="236" width="4" height="5"/><rect x="600" y="252" width="4" height="5"/><rect x="645" y="256" width="4" height="5"/></g>
+                                </g>
+                                <g class="rtrain">
+                                    <rect x="0" y="270" width="96" height="22" rx="6" class="car"/><rect x="100" y="270" width="96" height="22" rx="6" class="car"/>
+                                    <rect x="0" y="283" width="196" height="3" class="stripe"/>
+                                    <g class="twin"><rect x="10" y="274" width="12" height="7" rx="1.5"/><rect x="28" y="274" width="12" height="7" rx="1.5"/><rect x="46" y="274" width="12" height="7" rx="1.5"/><rect x="64" y="274" width="12" height="7" rx="1.5"/><rect x="110" y="274" width="12" height="7" rx="1.5"/><rect x="128" y="274" width="12" height="7" rx="1.5"/><rect x="146" y="274" width="12" height="7" rx="1.5"/><rect x="164" y="274" width="12" height="7" rx="1.5"/></g>
+                                </g>
+                                <rect x="270" y="292" width="460" height="3" class="track"/>
+                                <path class="hill-near" d="M270 300 Q360 288 450 302 T640 296 T730 300 V360 H270Z"/>
+                                <g class="branch">
+                                    <path d="M735 40 Q660 70 610 70 Q585 72 560 92" fill="none" stroke-width="7" stroke-linecap="round"/>
+                                    <path d="M650 64 Q640 92 612 108" fill="none" stroke-width="4" stroke-linecap="round"/>
+                                    <g class="f-spring">
+                                        <use href="#sakura" x="560" y="92"/><use href="#sakura" x="578" y="80"/><use href="#sakura" x="600" y="72"/><use href="#sakura" x="612" y="108"/><use href="#sakura" x="630" y="94"/>
+                                        <use href="#sakura" x="644" y="64"/><use href="#sakura" x="668" y="58"/><use href="#sakura" x="692" y="50"/><use href="#sakura" x="714" y="44"/>
+                                    </g>
+                                    <g class="f-summer">
+                                        <ellipse cx="566" cy="88" rx="16" ry="10"/><ellipse cx="596" cy="72" rx="18" ry="11"/><ellipse cx="616" cy="104" rx="16" ry="10"/><ellipse cx="640" cy="64" rx="18" ry="11"/>
+                                        <ellipse cx="670" cy="56" rx="18" ry="11"/><ellipse cx="700" cy="48" rx="18" ry="11"/><ellipse cx="626" cy="88" rx="12" ry="8"/>
+                                    </g>
+                                    <g class="f-fall">
+                                        <use href="#maple" x="562" y="92"/><use href="#maple" x="584" y="80"/><use href="#maple" x="604" y="72"/><use href="#maple" x="614" y="106"/>
+                                        <use href="#maple" x="642" y="64"/><use href="#maple" x="670" y="58"/><use href="#maple" x="696" y="50"/><use href="#maple" x="630" y="90"/>
+                                    </g>
+                                    <g class="f-winter"><path d="M600 66 Q616 62 630 66 M650 58 Q670 52 690 48" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/></g>
+                                </g>
+                                <g class="fall-layer">
+                                    <g class="p" style="--x:340px;--d:0s"><circle r="3.4"/></g><g class="p" style="--x:410px;--d:-2s"><circle r="3"/></g>
+                                    <g class="p" style="--x:470px;--d:-4s"><circle r="3.6"/></g><g class="p" style="--x:530px;--d:-1s"><circle r="2.8"/></g>
+                                    <g class="p" style="--x:600px;--d:-5s"><circle r="3.2"/></g><g class="p" style="--x:660px;--d:-3s"><circle r="3"/></g>
+                                    <g class="p" style="--x:380px;--d:-6s"><circle r="2.6"/></g><g class="p" style="--x:640px;--d:-7s"><circle r="3.4"/></g>
+                                </g>
+                            </g>
+                        </g>
+                        <g class="hot" tabindex="0" data-tip="Travel &amp; hiking: hackathons took me to Helsinki, Zurich and the Austrian Alps"><rect x="307" y="47" width="386" height="230" fill="transparent"/></g>
+                        <rect x="300" y="40" width="400" height="290" rx="4" fill="none" class="frame" stroke-width="14"/>
+                        <rect x="496" y="40" width="8" height="290" class="frame-fill"/>
+                        <rect x="300" y="181" width="400" height="8" class="frame-fill"/>
+                        <rect x="276" y="326" width="448" height="18" rx="5" class="sill"/>
+                        <rect x="240" y="24" width="520" height="6" rx="3" class="rod"/>
+                        <path class="curtain" d="M250 30 H330 Q318 120 330 210 Q322 290 300 360 H262 Q270 250 258 150 Q262 80 250 30Z"/>
+                        <path class="curtain" d="M750 30 H670 Q682 120 670 210 Q678 290 700 360 H738 Q730 250 742 150 Q738 80 750 30Z"/>
+                        <path d="M20 18 Q130 60 240 26 M760 26 Q870 62 980 18" fill="none" stroke="#B9AEC8" stroke-width="1.5"/>
+                        <g class="fairy"><circle cx="60" cy="32" r="4.5"/><circle cx="110" cy="42" r="4.5"/><circle cx="160" cy="42" r="4.5"/><circle cx="210" cy="33" r="4.5"/><circle cx="800" cy="35" r="4.5"/><circle cx="850" cy="44" r="4.5"/><circle cx="900" cy="41" r="4.5"/><circle cx="950" cy="29" r="4.5"/></g>
+
+                        <g class="hot cat" transform="translate(250 0)" tabindex="0" data-tip="My rubber-duck debugging partner">
+                            <path class="tail" d="M410 322 Q448 324 446 296 Q445 282 434 286" fill="none" stroke-width="7" stroke-linecap="round"/>
+                            <ellipse cx="388" cy="310" rx="28" ry="19" class="cat-body"/>
+                            <path d="M352 284 L356 262 L368 276 Z M378 276 L390 262 L392 284 Z" class="cat-body"/>
+                            <circle cx="372" cy="288" r="18" class="cat-body"/>
+                            <ellipse cx="365" cy="287" rx="4.5" ry="5" class="cat-eye"/><ellipse cx="380" cy="287" rx="4.5" ry="5" class="cat-eye"/>
+                            <circle cx="365" cy="287" r="2.2" class="pupil" data-cx="365" data-cy="287" data-off="250"/>
+                            <circle cx="380" cy="287" r="2.2" class="pupil" data-cx="380" data-cy="287" data-off="250"/>
+                        </g>
+                        <rect x="46" y="118" width="206" height="10" rx="3" class="wood"/>
+                        <g class="hot" tabindex="0" data-tip="Reading: novels on the shelf, papers on the desk">
+                            <rect x="58" y="74" width="14" height="44" rx="2" fill="#DCD0FF"/><rect x="74" y="80" width="12" height="38" rx="2" fill="#FFC9DE"/><rect x="88" y="70" width="16" height="48" rx="2" fill="#C6EBD8"/><rect x="106" y="84" width="10" height="34" rx="2" fill="#FFEFAE"/>
+                        </g>
+                        <g class="hot" tabindex="0" data-tip="1st place: CogCoVi Mini-Hackathon #11">
+                            <path d="M150 86 h26 v6 q0 18 -13 20 q-13 -2 -13 -20z" fill="#F5C96B"/><rect x="159" y="110" width="8" height="6" fill="#E0B054"/><rect x="153" y="114" width="20" height="5" rx="1.5" fill="#C9984A"/>
+                        </g>
+                        <g class="hot" tabindex="0" data-tip="Photography">
+                            <rect x="194" y="92" width="46" height="26" rx="5" fill="#5E5672"/><circle cx="217" cy="105" r="9" fill="#C9E4FF" stroke="#2B2340" stroke-width="3"/>
+                        </g>
+                        <g class="hot" tabindex="0" data-tip="Painting &amp; sketching: my favourite way to switch off">
+                            <rect x="80" y="160" width="140" height="196" rx="4" class="wood"/>
+                            <rect x="88" y="168" width="124" height="180" fill="#fff"/>
+                            <image href="assets/frame-photo.webp" x="92" y="172" width="116" height="172" preserveAspectRatio="xMidYMid slice"/>
+                        </g>
+                        <g class="hot" tabindex="0" data-tip="Badminton">
+                            <rect x="876" y="150" width="8" height="58" rx="3" fill="#C99B7B"/><rect x="875" y="190" width="10" height="20" rx="3" fill="#FFC9DE"/>
+                            <ellipse cx="880" cy="110" rx="30" ry="40" fill="none" stroke="#B8A7F0" stroke-width="6"/>
+                            <path d="M862 82 V138 M871 74 V146 M880 71 V149 M889 74 V146 M898 82 V138 M854 96 H906 M851 110 H909 M854 124 H906" stroke="#B8A7F0" stroke-width="1.2" opacity=".7"/>
+                        </g>
+                        <g class="hot" tabindex="0" data-tip="Singing &amp; slice-of-life anime">
+                            <path d="M762 222 Q762 174 790 174 Q818 174 818 222" fill="none" stroke="#5E5672" stroke-width="6" stroke-linecap="round"/>
+                            <rect x="752" y="212" width="18" height="30" rx="8" fill="#FFC9DE"/><rect x="810" y="212" width="18" height="30" rx="8" fill="#FFC9DE"/>
+                        </g>
+                        <rect x="130" y="398" width="740" height="16" rx="4" class="wood"/>
+                        <rect x="160" y="414" width="14" height="110" class="wood-dark"/><rect x="826" y="414" width="14" height="110" class="wood-dark"/>
+                        <rect x="640" y="414" width="186" height="46" class="wood-dark"/>
+                        <g class="hot lamp" transform="translate(464 0) scale(-1 1)" tabindex="0" role="button" aria-label="Switch the room between day and night" data-tip="Click to switch day and night">
+                            <circle cx="200" cy="330" r="110" fill="url(#lampglow)" class="glow"/>
+                            <ellipse cx="232" cy="396" rx="28" ry="6" fill="#5E5672"/>
+                            <path d="M232 394 L254 334 L206 300" fill="none" stroke="#5E5672" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M180 280 L232 302 L214 330 Z" fill="#FFC9DE" stroke="#2B2340" stroke-width="2" stroke-linejoin="round"/>
+                            <circle cx="210" cy="318" r="6" class="bulb"/>
+                        </g>
+                        <g class="hot" tabindex="0" data-tip="My thesis: monocular depth estimation for prostheses (paper accepted)">
+                            <rect x="276" y="382" width="92" height="16" rx="2" fill="#B8A7F0"/><rect x="284" y="368" width="80" height="14" rx="2" fill="#C6EBD8"/><rect x="280" y="356" width="86" height="12" rx="2" fill="#FFD5C4"/>
+                        </g>
+                        <g class="hot" tabindex="0" data-tip="Day job: building a self-service AI platform at Siemens Healthineers">
+                            <rect x="430" y="298" width="140" height="96" rx="6" fill="#2B2340"/>
+                            <g clip-path="url(#screen)">
+                                <rect x="436" y="304" width="128" height="84" fill="#211B33"/>
+                                <g class="code"><rect x="444" y="312" width="40" height="4" rx="2" fill="#FF9EC2"/><rect x="452" y="322" width="56" height="4" rx="2" fill="#DCD0FF"/><rect x="452" y="332" width="34" height="4" rx="2" fill="#FFEFAE"/><rect x="460" y="342" width="62" height="4" rx="2" fill="#C6EBD8"/><rect x="452" y="352" width="28" height="4" rx="2" fill="#FF9EC2"/><rect x="444" y="362" width="48" height="4" rx="2" fill="#FFEFAE"/><rect x="452" y="372" width="66" height="4" rx="2" fill="#C9E4FF"/></g>
+                                <rect x="444" y="372" width="5" height="8" fill="#fff" class="caret"/>
+                            </g>
+                            <path d="M414 394 H586 L578 404 H422 Z" fill="#9A8BA8"/>
+                        </g>
+                        <g class="hot" tabindex="0" data-tip="Fuel for hackathons">
+                            <g class="steam" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round"><path d="M612 352 q-6 -10 0 -18 q6 -8 0 -16"/><path d="M624 354 q-6 -10 0 -18 q6 -8 0 -16"/></g>
+                            <rect x="602" y="362" width="32" height="36" rx="6" fill="#C6EBD8" stroke="#2B2340" stroke-width="2"/>
+                            <path d="M634 372 q12 0 12 10 q0 10 -12 10" fill="none" stroke="#2B2340" stroke-width="2"/>
+                        </g>
+                        <g class="hot" tabindex="0" data-tip="Sudoku">
+                            <rect x="664" y="380" width="70" height="18" rx="2" fill="#FFEFAE" stroke="#2B2340" stroke-width="2" transform="skewX(-20) translate(140 0)"/>
+                        </g>
+                        <g class="hot" tabindex="0" data-tip="Hiking &amp; the outdoors">
+                            <g class="leaves" fill="#9FD6BB" stroke="#5B9C7E" stroke-width="1.5"><path d="M810 362 Q786 330 790 300 Q812 326 810 362Z"/><path d="M812 362 Q820 320 846 304 Q842 342 812 362Z"/><path d="M811 362 Q796 346 774 344 Q790 366 811 362Z"/><path d="M812 362 Q832 344 852 346 Q838 368 812 362Z"/></g>
+                            <path d="M790 360 H834 L828 398 H796 Z" fill="#FFD5C4" stroke="#2B2340" stroke-width="2"/>
+                        </g>
+                    </svg>
+                    <div class="scene-tip" role="status" aria-live="polite"></div>
+                    <span class="room-hint">tap things in my room ✦</span>
                 </div>
-                <div class="hero-decoration" aria-hidden="true">
-                    <div class="deco-circle"></div>
-                    <div class="deco-ring"></div>
+                <figcaption class="seasons" role="radiogroup" aria-label="Season">
+                    <button role="radio" aria-checked="true" data-season="spring">spring</button>
+                    <button role="radio" aria-checked="false" data-season="summer">summer</button>
+                    <button role="radio" aria-checked="false" data-season="fall">fall</button>
+                    <button role="radio" aria-checked="false" data-season="winter">winter</button>
+                </figcaption>
+            </figure>
+            <p class="hero-foot">Feel free to look around my room, or scroll down for my work ↓</p>
+        </section>
+
+        <!-- ============ WORK ============ -->
+        <section id="work" class="section">
+            <div class="sec-head reveal">
+                <p class="kicker">01 · Experience</p>
+                <h2>Where I've been <em>building</em></h2>
+            </div>
+            <div class="jobs reveal">
+                <div class="j-tabs" role="tablist" aria-label="Experience">
+                    <button role="tab" id="tab-0" aria-controls="job-0" aria-selected="true" tabindex="0" style="--c: #F6C9D8"><span class="t-yr">2026 –</span><span class="t-org">Siemens Healthineers</span><span class="t-role">AI Engineer</span></button>
+                    <button role="tab" id="tab-1" aria-controls="job-1" aria-selected="false" tabindex="-1" style="--c: #DDD3FB"><span class="t-yr">2025</span><span class="t-org">Siemens Healthineers</span><span class="t-role">AI/ML Working Student</span></button>
+                    <button role="tab" id="tab-2" aria-controls="job-2" aria-selected="false" tabindex="-1" style="--c: #CDEBDC"><span class="t-yr">2025</span><span class="t-org">Mercedes-Benz AG</span><span class="t-role">Data Science &amp; AI Intern</span></button>
+                    <button role="tab" id="tab-3" aria-controls="job-3" aria-selected="false" tabindex="-1" style="--c: #FBE6A6"><span class="t-yr">2024</span><span class="t-org">Fraunhofer IIS</span><span class="t-role">Machine Learning Intern</span></button>
+                    <button role="tab" id="tab-4" aria-controls="job-4" aria-selected="false" tabindex="-1" style="--c: #CFE3FB"><span class="t-yr">2024</span><span class="t-org">Surgical Planning Lab</span><span class="t-role">Working Student</span></button>
+                    <button role="tab" id="tab-5" aria-controls="job-5" aria-selected="false" tabindex="-1" style="--c: #FBD7C7"><span class="t-yr">2022</span><span class="t-org">ZS Associates</span><span class="t-role">Data Engineer</span></button>
+                    <button role="tab" id="tab-6" aria-controls="job-6" aria-selected="false" tabindex="-1" style="--c: #F6C9D8"><span class="t-yr">2020</span><span class="t-org">Tata Consultancy Services</span><span class="t-role">System Engineer</span></button>
+                </div>
+                <div class="j-panels">
+                    <article role="tabpanel" id="job-0" aria-labelledby="tab-0" class="j-panel" style="--c: #F6C9D8">
+                        <p class="j-when">Oct 2026 – now · Erlangen · Hybrid Cloud, HPC &amp; AI</p>
+                        <h3>AI Engineer <span>at Siemens Healthineers</span></h3>
+                        <ul class="ticks">
+                            <li>Developing an enterprise-wide <b>self-service AI platform</b> that centralizes company-approved AI tools, with instant 30-day sandbox environments.</li>
+                            <li>Building an intelligent <b>tool recommendation system</b> that matches employees' needs to the right approved tools, across skill levels.</li>
+                            <li>Consolidating tool discovery, evaluation and sandbox provisioning into one unified platform.</li>
+                        </ul>
+                    </article>
+                    <article role="tabpanel" id="job-1" aria-labelledby="tab-1" class="j-panel" style="--c: #DDD3FB" hidden>
+                        <p class="j-when">Sep 2025 – Sep 2026 · Erlangen · Cybersecurity</p>
+                        <h3>AI/ML Working Student <span>at Siemens Healthineers</span></h3>
+                        <ul class="ticks">
+                            <li>Automated cybersecurity news analysis to surface threats and CVEs as structured intelligence reports.</li>
+                            <li>Built Snowflake dashboards and interactive network graphs of server ↔ application relationships.</li>
+                            <li>Digitized mandatory training with a Power Apps solution: quizzes, notifications, completion tracking.</li>
+                            <li><b>Founded the AI in Cybersecurity community</b> for knowledge sharing and AI adoption.</li>
+                        </ul>
+                        <p class="chips">Python · FastAPI · Snowflake · Power Apps · Power Automate</p>
+                    </article>
+                    <article role="tabpanel" id="job-2" aria-labelledby="tab-2" class="j-panel" style="--c: #CDEBDC" hidden>
+                        <p class="j-when">Feb – Aug 2025 · Stuttgart</p>
+                        <h3>Data Science &amp; AI Intern <span>at Mercedes-Benz AG</span></h3>
+                        <p class="j-stat"><b>+35%</b> customer engagement</p>
+                        <ul class="ticks">
+                            <li>Architected an end-to-end vehicle recommendation MLOps pipeline: MLflow versioning, CI/CD, drift monitoring, automated retraining.</li>
+                            <li>Developed a GenAI press-release generator with prompt optimization, hallucination mitigation and factual-consistency checks.</li>
+                            <li>Ensured GDPR and AI governance compliance; certified in Responsible AI, AI Governance and FOSS Awareness.</li>
+                        </ul>
+                        <p class="chips">PySpark · Azure Databricks · MLflow · FastAPI · Docker · RAG</p>
+                    </article>
+                    <article role="tabpanel" id="job-3" aria-labelledby="tab-3" class="j-panel" style="--c: #FBE6A6" hidden>
+                        <p class="j-when">Nov 2024 – Jan 2025 · Erlangen</p>
+                        <h3>Machine Learning Intern <span>at Fraunhofer IIS</span></h3>
+                        <ul class="ticks">
+                            <li>Designed standardized subjective video-quality protocols and trained neural networks for automated quality scoring.</li>
+                            <li>Implemented and evaluated SOTA image quality models (DSLFIQA, HyperIQA) to guide architecture selection.</li>
+                        </ul>
+                        <p class="chips">PyTorch · TensorFlow · OpenCV · IQA</p>
+                    </article>
+                    <article role="tabpanel" id="job-4" aria-labelledby="tab-4" class="j-panel" style="--c: #CFE3FB" hidden>
+                        <p class="j-when">Aug – Oct 2024 · Erlangen · Surgical Planning &amp; Robotic Cognition Lab</p>
+                        <h3>Working Student <span>at the Surgical Planning Lab</span></h3>
+                        <p class="j-stat"><b>days → hours</b> manual workflow, automated</p>
+                        <ul class="ticks">
+                            <li>Generated 500+ high-fidelity anatomical 3D meshes with collision-aware validation.</li>
+                            <li>Automated medical image preprocessing, labeling and segmentation.</li>
+                        </ul>
+                        <p class="chips">PyTorch · Blender · Trimesh · Open3D</p>
+                    </article>
+                    <article role="tabpanel" id="job-5" aria-labelledby="tab-5" class="j-panel" style="--c: #FBD7C7" hidden>
+                        <p class="j-when">Jul 2022 – Sep 2023 · Pune</p>
+                        <h3>Data Engineer <span>at ZS Associates</span></h3>
+                        <p class="j-stat"><b>5B+</b> patient-level records</p>
+                        <ul class="ticks">
+                            <li>Designed scalable ETL architectures for pharma analytics and business reporting.</li>
+                            <li>Owned delivery end-to-end, from requirements gathering to UAT and production on Azure Databricks.</li>
+                        </ul>
+                        <p class="chips">Azure Databricks · PySpark · SQL · Azure Data Factory</p>
+                    </article>
+                    <article role="tabpanel" id="job-6" aria-labelledby="tab-6" class="j-panel" style="--c: #F6C9D8" hidden>
+                        <p class="j-when">Jan 2020 – Jun 2022 · Ahmedabad</p>
+                        <h3>System Engineer <span>at Tata Consultancy Services</span></h3>
+                        <ul class="ticks">
+                            <li>Designed AWS cloud architectures and PySpark ETL pipelines for a major pharma client's cloud migration.</li>
+                            <li>Built automated data-validation and CI/CD frameworks for reliable, faster reporting.</li>
+                        </ul>
+                        <p class="chips">AWS · PySpark · SQL · CI/CD</p>
+                    </article>
                 </div>
             </div>
         </section>
 
-        <!-- Community -->
-        <section class="community">
-            <div class="container">
-                <div class="community-card">
-                    <span class="community-icon">✦</span>
-                    <div class="community-content">
-                        <h3>Founded 'AI in Cybersecurity' Community at Siemens Healthineers</h3>
-                        <p>
-                            I started an internal community for the Cybersecurity department to connect people working on similar AI problems.
-                            I organize knowledge-sharing sessions and curate centralized resources on AI tools and use cases.
-                        </p>
+        <!-- ============ RESEARCH + PUBLICATION ============ -->
+        <section id="research" class="section">
+            <div class="sec-head reveal">
+                <p class="kicker">02 · Research</p>
+                <h2>Depth perception for <em>smarter prostheses</em></h2>
+            </div>
+            <article class="research reveal">
+                <div class="r-text">
+                    <p class="r-meta">Master's Thesis · FAU Erlangen-Nürnberg · Oct 2025 – Sep 2026</p>
+                    <h3>Monocular Depth Estimation for Lower-Limb Prostheses Control</h3>
+                    <p class="r-lead">Can a single knee-level camera tell a prosthesis what the ground ahead looks like? I benchmarked depth foundation models from a prosthetic viewpoint, then adapted them to it.</p>
+                    <ol class="r-steps">
+                        <li><b>Benchmark</b><span>4 state-of-the-art monocular depth models on 3,144 prosthesis-view images</span></li>
+                        <li><b>Adapt</b><span>Fine-tuned Marigold with full fine-tuning and LoRA</span></li>
+                        <li><b>Perceive</b><span>18 vision-language + segmentation configurations for walkable-area detection</span></li>
+                    </ol>
+                    <p class="chips">PyTorch · CUDA · OpenCV · Marigold · Depth Anything V2 · Depth Pro · VGGT · SAM3 · VLMs</p>
+                </div>
+                <div class="r-viz" aria-label="Key results">
+                    <p class="viz-label">Depth error (AbsRel, lower is better)</p>
+                    <div class="bars">
+                        <div class="bar-row"><span>zero-shot</span><div class="bar"><i style="--v: 100%"></i></div><b>0.160</b></div>
+                        <div class="bar-row good"><span>fine-tuned</span><div class="bar"><i style="--v: 50%"></i></div><b>0.080</b></div>
                     </div>
+                    <p class="viz-note">↓ 50% error after adapting to the prosthetic viewpoint</p>
+                    <div class="viz-split">
+                        <div class="ring" style="--p: 92">
+                            <svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="50" class="ring-bg"/><circle cx="60" cy="60" r="50" class="ring-fg"/></svg>
+                            <div class="ring-num"><b>0.920</b><span>IoU</span></div>
+                        </div>
+                        <p class="ring-cap">Best walkable-area detection, out of 18 VLM + segmentation setups</p>
+                    </div>
+                </div>
+            </article>
+
+            <article id="publications" class="pub reveal">
+                <a class="pub-page" href="https://arxiv.org/abs/2610.35018" target="_blank" rel="noopener" aria-label="Open the paper on arXiv">
+                    <img src="assets/paper-page1.webp" alt="First page of the paper 'Zero-Shot Monocular Depth Estimation for Visual Perception in Lower-Limb Prostheses' with the author list starting with Ishi Vijayvergiya" width="1100" height="791" loading="lazy">
+                    <span class="pub-peek">View on arXiv ↗</span>
+                </a>
+                <div class="pub-info">
+                    <p class="pub-venue"><span class="badge-soft">Publication · accepted 2026</span><span>arXiv:2610.35018 · cs.CV</span></p>
+                    <h3>Zero-Shot Monocular Depth Estimation for Visual Perception in Lower-Limb Prostheses</h3>
+                    <p class="authors"><b class="author-me">Ishi Vijayvergiya</b>, Marc Hölle, Youssef Dawoud, Amir El-Ghoussani, Michele De Vita, Rohan Asthana, Philipp Beckerle, Vasileios Belagiannis</p>
+                    <p class="affil">Friedrich-Alexander-Universität Erlangen-Nürnberg</p>
+                    <p class="pub-tldr"><span>Summary</span>We introduce the <b>Lower-Limb Prosthesis (LP) dataset</b>, recorded with a leg-mounted camera, and run the first systematic benchmark of four state-of-the-art monocular depth models from a prosthetic viewpoint.</p>
+                    <div class="pub-links">
+                        <a href="https://arxiv.org/pdf/2610.35018" target="_blank" rel="noopener" class="btn btn-ink btn-sm">PDF</a>
+                        <a href="https://arxiv.org/abs/2610.35018" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">arXiv</a>
+                        <a href="https://github.com/Ishivijay/lp_dataset" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Code &amp; dataset</a>
+                        <button type="button" class="btn btn-ghost btn-sm cite-btn">Cite ❝</button>
+                    </div>
+                    <pre class="bibtex" hidden>@article{vijayvergiya2026zeroshot,
+  title   = {Zero-Shot Monocular Depth Estimation for Visual Perception in Lower-Limb Prostheses},
+  author  = {Vijayvergiya, Ishi and H{\"o}lle, Marc and Dawoud, Youssef and El-Ghoussani, Amir and De Vita, Michele and Asthana, Rohan and Beckerle, Philipp and Belagiannis, Vasileios},
+  journal = {arXiv preprint arXiv:2610.35018},
+  year    = {2026}
+}</pre>
+                </div>
+            </article>
+        </section>
+
+        <!-- ============ PROJECTS ============ -->
+        <section id="projects" class="section">
+            <div class="sec-head reveal">
+                <p class="kicker">03 · Projects</p>
+                <h2>Projects</h2>
+                <p class="sec-sub">Hover or tap a card to flip it.</p>
+            </div>
+            <div class="shelf">
+                <article class="flip reveal" tabindex="0" style="--c: #CDEBDC; --c2: #F2FAF6">
+                    <div class="flip-inner">
+                        <div class="flip-front">
+                            <span class="f-badge">1st place · CogCoVi #11</span>
+                            <svg class="f-icon" viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 34 H54 C54 46 44 54 32 54 C20 54 10 46 10 34Z"/><path d="M22 28 C22 20 28 16 32 22 C36 14 44 18 42 28"/><path d="M30 12 C32 8 36 8 38 10"/><circle cx="26" cy="40" r="1.5"/><circle cx="38" cy="42" r="1.5"/></svg>
+                            <h3>CalT</h3>
+                            <p class="f-sub">AI-powered nutrition tracker</p>
+                            <p class="f-kicker">Open source · Android</p>
+                            <span class="f-hint">↻</span>
+                        </div>
+                        <div class="flip-back">
+                            <h3>CalT</h3>
+                            <ul class="ticks">
+                                <li>Estimates calories, macros and portions directly from meal photos with multimodal AI.</li>
+                                <li>AI nutrition coach that spots daily gaps and personalizes tips, with user-editable prompts.</li>
+                                <li>Goal-progress heatmap and bring-your-own-key AI; won CogCoVi Mini-Hackathon #11.</li>
+                            </ul>
+                            <p class="chips">Flutter · Gemini · Vision LLMs · Android</p>
+                            <a href="https://github.com/Ishivijay/CalT" target="_blank" rel="noopener" class="link">View on GitHub ↗</a>
+                        </div>
+                    </div>
+                </article>
+                <article class="flip reveal" tabindex="0" style="--c: #CFE3FB; --c2: #F3F8FF">
+                    <div class="flip-inner">
+                        <div class="flip-front">
+                            <span class="f-badge">Junction 2026</span>
+                            <svg class="f-icon" viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 54 H56"/><path d="M12 54 V30 H24 V54"/><path d="M24 54 V16 H38 V54"/><path d="M38 54 V24 H52 V54"/><path d="M29 22 h4 M29 30 h4 M29 38 h4 M16 36 h4 M16 44 h4 M43 30 h4 M43 38 h4"/><circle cx="48" cy="12" r="4"/></svg>
+                            <h3>StartupCity</h3>
+                            <p class="f-sub">AI-powered 3D startup explorer</p>
+                            <p class="f-kicker">Web · 3D · Helsinki</p>
+                            <span class="f-hint">↻</span>
+                        </div>
+                        <div class="flip-back">
+                            <h3>StartupCity</h3>
+                            <ul class="ticks">
+                                <li>Interactive 3D Helsinki with 2,736 real buildings and 143 startups.</li>
+                                <li>Context.dev + Gemini for profiles, funding, hiring, live news and AI-narrated briefings.</li>
+                                <li>Browser-based, street-level exploration with location-based discovery.</li>
+                            </ul>
+                            <p class="chips">React · TypeScript · WebGL · Gemini</p>
+                            <a href="https://github.com/Ishivijay/StartupCity" target="_blank" rel="noopener" class="link">View on GitHub ↗</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- ============ PLAYGROUND ============ -->
+        <section id="playground" class="section">
+            <div class="sec-head reveal">
+                <p class="kicker">04 · Playground</p>
+                <h2>Hackathons &amp; <em>happy accidents</em></h2>
+                <p class="sec-sub">A messy desk of memories. Drag things around, click a photo to open it.</p>
+            </div>
+            <div class="board reveal" aria-label="Collage of hackathon photos and notes; items can be dragged">
+                <span class="drag-hint" aria-hidden="true">✥ drag to move</span>
+                <figure class="item polaroid" style="--x: 3%; --y: 6%; --r: -5deg; --w: 250px">
+                    <img src="assets/hackathons/cogcovi-certificate.webp" alt="First Place certificate, CogCoVi Mini-Hackathon #11" draggable="false" loading="lazy">
+                    <figcaption><b>1st place</b> · CogCoVi #11, Erlangen</figcaption>
+                </figure>
+                <figure class="item polaroid" style="--x: 27%; --y: 2%; --r: 4deg; --w: 190px">
+                    <img class="tall" src="assets/hackathons/junction-banner.webp" alt="Team StartupCity at Junction 2026" draggable="false" loading="lazy">
+                    <figcaption><b>Junction 2026</b> · Helsinki</figcaption>
+                </figure>
+                <div class="item note" style="--x: 46%; --y: 8%; --r: -3deg; --w: 220px; --c: #FFF1B8">
+                    <p class="note-t">Agent on a Leash</p>
+                    <p>AI-agent payment authorization with natural-language policies and explainable decisions.</p>
+                    <span class="note-f">Swiss AI Weeks · Zurich</span>
+                </div>
+                <figure class="item polaroid" style="--x: 68%; --y: 4%; --r: 6deg; --w: 240px">
+                    <img src="assets/hackathons/swiss-booth.webp" alt="Photo booth at Swiss AI Weeks" draggable="false" loading="lazy">
+                    <figcaption><b>Swiss AI Weeks</b> · hats mandatory</figcaption>
+                </figure>
+                <figure class="item polaroid" style="--x: 6%; --y: 52%; --r: 3deg; --w: 250px">
+                    <img src="assets/hackathons/music-team.webp" alt="Team MoveChestra in the Austrian Alps" draggable="false" loading="lazy">
+                    <figcaption><b>Music &amp; AI</b> · Austrian Alps</figcaption>
+                </figure>
+                <div class="item note" style="--x: 31%; --y: 56%; --r: 4deg; --w: 210px; --c: #FDE0EA">
+                    <p class="note-t">MoveChestra</p>
+                    <p>A webcam app that turns body movement into live music.</p>
+                    <span class="note-f">Music &amp; AI Hackathon</span>
+                </div>
+                <figure class="item polaroid" style="--x: 50%; --y: 50%; --r: -4deg; --w: 240px">
+                    <img src="assets/hackathons/diaper-coding.webp" alt="Ishi working with mentors at dAIperHack" draggable="false" loading="lazy">
+                    <figcaption><b>dAIperHack</b> · FAU × P&amp;G</figcaption>
+                </figure>
+                <figure class="item polaroid" style="--x: 74%; --y: 54%; --r: 3deg; --w: 210px">
+                    <img src="assets/hackathons/junction-selfie.webp" alt="Late-night selfie at Junction" draggable="false" loading="lazy">
+                    <figcaption>12:52 am, still building</figcaption>
+                </figure>
+                <span class="item sticker-round" style="--x: 88%; --y: 40%; --r: 12deg; --w: 96px">best<br>team ✦</span>
+            </div>
+        </section>
+
+        <!-- ============ ABOUT ============ -->
+        <section id="about" class="section">
+            <div class="about reveal">
+                <div class="about-portrait">
+                    <span class="about-blob" aria-hidden="true"></span>
+                    <img src="assets/portrait-oneline.webp" alt="One-line sketch portrait of Ishi Vijayvergiya with glasses and long wavy hair" width="640" height="959">
+                </div>
+                <div class="about-text">
+                    <p class="kicker">05 · About</p>
+                    <h2>A little <em>about me</em></h2>
+                    <p>I'm an AI engineer who loves the space between research and real products. I've built MLOps pipelines for cars, GenAI tools for communications teams, data platforms for pharma and depth perception for prosthetics. Now I help a whole company discover and adopt AI at Siemens Healthineers.</p>
+                    <p>Off the clock you'll find me painting, hiking, on a badminton court, singing, or halfway through a slice-of-life anime.</p>
+                    <h3 class="mini">Skills &amp; tools</h3>
+                    <dl class="skills">
+                        <div><dt>GenAI &amp; LLMs</dt><dd>Agentic AI · RAG · LangChain · Prompt Engineering · LLM Fine-tuning · LoRA · VLMs · Multimodal AI · Google ADK · Gemini</dd></div>
+                        <div><dt>ML &amp; Vision</dt><dd>PyTorch · TensorFlow · scikit-learn · Transformers · Depth Estimation · Image Segmentation · OpenCV · NLP</dd></div>
+                        <div><dt>MLOps &amp; Cloud</dt><dd>Azure Databricks · AWS · Snowflake · MLflow · Docker · CI/CD · GitHub Actions · Azure Data Factory · HPC</dd></div>
+                        <div><dt>Programming</dt><dd>Python · SQL · PySpark · pandas · NumPy · FastAPI · Flutter · React · TypeScript</dd></div>
+                        <div><dt>Consulting</dt><dd>Requirements Gathering · Stakeholder Management · Solution Architecture · AI Governance</dd></div>
+                        <div><dt>Languages</dt><dd>English (C1) · German (A2)</dd></div>
+                    </dl>
+                    <h3 class="mini">Education</h3>
+                    <ul class="edu">
+                        <li><b>M.Sc. Autonomy Technologies</b><span>FAU Erlangen-Nürnberg · 2026</span></li>
+                        <li><b>B.Tech. Computer Science &amp; Engineering</b><span>JECRC University, Jaipur · 2019</span></li>
+                    </ul>
                 </div>
             </div>
         </section>
 
-        <!-- Work Experience — Bento Grid -->
-        <section id="work" class="work">
-            <div class="container">
-                <h2>Experience</h2>
-                <div class="bento">
-
-                    <!-- Row 1: Siemens — full width, current role -->
-                    <article class="bento-tile bento-wide featured">
-                        <div class="tile-header">
-                            <span class="tile-num">01</span>
-                            <span class="tile-company">Siemens Healthineers · now</span>
-                        </div>
-                        <h3>Threat Intelligence Automation</h3>
-                        <ul class="bullets">
-                            <li>Automated news analysis to identify security indicators (CVEs) and generate structured threat reports</li>
-                            <li>Built Snowflake dashboard + interactive network graph for visualization of tabular data in graph format</li>
-                            <li>Digitized mandatory training with Power Apps, replacing manual SharePoint workflows</li>
-                        </ul>
-                        <div class="tile-tech">
-                            <span>Python</span><span>FastAPI</span><span>Snowflake</span><span>Power Apps</span>
-                        </div>
-                    </article>
-
-                    <!-- Row 2: Mercedes Vehicle Rec (2 cols) + Stat tile (1 col) -->
-                    <article class="bento-tile bento-2col">
-                        <div class="tile-header">
-                            <span class="tile-num">02</span>
-                            <span class="tile-company">Mercedes-Benz · 2025</span>
-                        </div>
-                        <h3>Vehicle Recommendation System</h3>
-                        <ul class="bullets">
-                            <li>Architected end-to-end MLOps pipeline with personalized recommendations for new and non-customers</li>
-                            <li>CI/CD deployment and model versioning via MLFlow and GitHub Actions</li>
-                            <li>Built monitoring dashboards with drift detection and automated retraining</li>
-                        </ul>
-                        <div class="tile-tech">
-                            <span>PySpark</span><span>Databricks</span><span>MLFlow</span><span>scikit-learn</span>
-                        </div>
-                    </article>
-
-                    <div class="bento-stat">
-                        <span class="stat-number">35%</span>
-                        <span class="stat-label">customer engagement lift</span>
-                    </div>
-
-                    <!-- Row 3: Mercedes Press (1 col) + Fraunhofer (2 cols) -->
-                    <article class="bento-tile bento-1col">
-                        <div class="tile-header">
-                            <span class="tile-num">03</span>
-                            <span class="tile-company">Mercedes-Benz · 2025</span>
-                        </div>
-                        <h3>Automated Press Release Generator</h3>
-                        <ul class="bullets">
-                            <li>Collaborated on GenAI solution with prompt optimization and hallucination mitigation</li>
-                            <li>Implemented factual consistency checks to deliver brand-aligned content</li>
-                            <li>Ensured GDPR and AI governance compliance</li>
-                        </ul>
-                        <div class="tile-tech">
-                            <span>GenAI</span><span>RAG</span><span>FastAPI</span><span>Docker</span>
-                        </div>
-                    </article>
-
-                    <article class="bento-tile bento-2col">
-                        <div class="tile-header">
-                            <span class="tile-num">04</span>
-                            <span class="tile-company">Fraunhofer IIS · 2024</span>
-                        </div>
-                        <h3>Neural Video Quality Assessment</h3>
-                        <ul class="bullets">
-                            <li>Designed standardized subjective-test protocols with codec engineers</li>
-                            <li>Trained neural network for automated quality scoring, reducing manual evaluation time</li>
-                            <li>Analyzed & implemented SOTA metrics (DSLFIQA, hyperIQA); influenced architecture decisions</li>
-                        </ul>
-                        <div class="tile-tech">
-                            <span>PyTorch</span><span>TensorFlow</span><span>OpenCV</span><span>IQA</span>
-                        </div>
-                    </article>
-
-                    <!-- Row 4: Surgical Lab (2 cols) + ZS (1 col) -->
-                    <article class="bento-tile bento-2col">
-                        <div class="tile-header">
-                            <span class="tile-num">05</span>
-                            <span class="tile-company">Surgical Planning Lab · 2024</span>
-                        </div>
-                        <h3>3D Anatomical Mesh Generation</h3>
-                        <ul class="bullets">
-                            <li>Produced 500+ high-fidelity 3D anatomical meshes with collision-aware validation</li>
-                            <li>Built end-to-end preprocessing with automated labeling and segmentation</li>
-                            <li class="result">Multi-day manual workflow became hours-long automated pipeline</li>
-                        </ul>
-                        <div class="tile-tech">
-                            <span>PyTorch</span><span>OpenCV</span><span>Blender</span><span>Open3D</span>
-                        </div>
-                    </article>
-
-                    <article class="bento-tile bento-1col">
-                        <div class="tile-header">
-                            <span class="tile-num">06</span>
-                            <span class="tile-company">ZS Associates · 22–23</span>
-                        </div>
-                        <h3>Pharma Data at Scale</h3>
-                        <ul class="bullets">
-                            <li>Scalable ETL architectures processing 5B+ patient records</li>
-                            <li>Owned full delivery lifecycle from requirements through UAT</li>
-                            <li>Architected Azure Databricks solutions ensuring regulatory compliance</li>
-                        </ul>
-                        <div class="tile-tech">
-                            <span>Databricks</span><span>PySpark</span><span>SQL</span><span>Azure</span>
-                        </div>
-                    </article>
-
-                </div>
-            </div>
-        </section>
-
-        <!-- Side Projects — Bento -->
-        <section id="projects" class="projects-section">
-            <div class="container">
-                <h2>Personal projects</h2>
-                <div class="bento bento-side">
-
-                    <article class="bento-tile bento-side-tall featured">
-                        <div class="tile-header">
-                            <span class="tile-label">Multi-Agent System</span>
-                        </div>
-                        <h3>TravelConcierge AI</h3>
-                        <ul class="bullets">
-                            <li>4 specialized agents (transport, accommodation, itinerary, food) using Google ADK</li>
-                            <li>Semantic validation with constraint checking and structured JSON via Pydantic</li>
-                        </ul>
-                        <div class="tile-tech">
-                            <span>Gemini</span><span>ADK</span><span>Flask</span><span>Pydantic</span>
-                        </div>
-                    </article>
-
-                    <article class="bento-tile featured">
-                        <div class="tile-header">
-                            <span class="tile-label">NLP + Vector Search</span>
-                        </div>
-                        <h3>Book Recommendation Engine</h3>
-                        <ul class="bullets">
-                            <li>Hybrid recommender using ChromaDB vector embeddings with KNN on 10K+ books</li>
-                            <li>Streamlit UI with batched embeddings for optimal performance</li>
-                        </ul>
-                        <div class="tile-tech">
-                            <span>Python</span><span>NLP</span><span>ChromaDB</span><span>GenAI</span>
-                        </div>
-                    </article>
-
-                </div>
-            </div>
-        </section>
-
-        <!-- About / Background -->
-        <section id="about" class="about">
-            <div class="container">
-                <div class="about-grid">
-                    <div class="journey">
-                        <h2>How I got here</h2>
-                        <div class="timeline">
-                            <div class="timeline-item active">
-                                <div class="timeline-dot"></div>
-                                <div class="timeline-content">
-                                    <span class="year">now</span>
-                                    <p class="role">Master's Thesis</p>
-                                    <p class="company">FAU Erlangen-Nürnberg</p>
-                                    <p class="note">Monocular Depth Estimation for Prosthesis Control</p>
-                                </div>
-                            </div>
-                            <div class="timeline-item active">
-                                <div class="timeline-dot"></div>
-                                <div class="timeline-content">
-                                    <span class="year">now</span>
-                                    <p class="role">AI/ML Working Student</p>
-                                    <p class="company">Siemens Healthineers · Erlangen</p>
-                                    <p class="note">Threat intelligence automation + founded AI community</p>
-                                </div>
-                            </div>
-                            <div class="timeline-item">
-                                <div class="timeline-dot"></div>
-                                <div class="timeline-content">
-                                    <span class="year">2025</span>
-                                    <p class="role">Data Science & AI Intern</p>
-                                    <p class="company">Mercedes-Benz · Stuttgart</p>
-                                    <p class="note">Recommendation systems, LLMs, and AI governance</p>
-                                </div>
-                            </div>
-                            <div class="timeline-item">
-                                <div class="timeline-dot"></div>
-                                <div class="timeline-content">
-                                    <span class="year">2024</span>
-                                    <p class="role">ML Intern</p>
-                                    <p class="company">Fraunhofer IIS · Erlangen</p>
-                                    <p class="note">Neural video quality assessment</p>
-                                </div>
-                            </div>
-                            <div class="timeline-item">
-                                <div class="timeline-dot"></div>
-                                <div class="timeline-content">
-                                    <span class="year">2024</span>
-                                    <p class="role">Working Student</p>
-                                    <p class="company">Surgical Planning Lab · Erlangen</p>
-                                    <p class="note">3D mesh generation for surgical planning</p>
-                                </div>
-                            </div>
-                            <div class="timeline-item">
-                                <div class="timeline-dot"></div>
-                                <div class="timeline-content">
-                                    <span class="year">22–23</span>
-                                    <p class="role">Data Engineer</p>
-                                    <p class="company">ZS Associates · Pune</p>
-                                    <p class="note">Big data ETL for pharma analytics</p>
-                                </div>
-                            </div>
-                            <div class="timeline-item">
-                                <div class="timeline-dot"></div>
-                                <div class="timeline-content">
-                                    <span class="year">20–22</span>
-                                    <p class="role">System Engineer</p>
-                                    <p class="company">TCS · Ahmedabad</p>
-                                    <p class="note">Cloud migration for pharma</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="sidebar">
-                        <div class="sidebar-block">
-                            <h2>Education</h2>
-                            <div class="edu-item">
-                                <p><strong>M.Sc. Autonomy Technologies</strong></p>
-                                <p class="company">FAU Erlangen-Nürnberg</p>
-                                <p class="note">Thesis: Monocular Depth Estimation for Prosthesis Control. Graduating late 2026.</p>
-                            </div>
-                            <div class="edu-item">
-                                <p><strong>B.Tech. Computer Science & Engineering</strong></p>
-                                <p class="company">JECRC University, Jaipur</p>
-                                <p class="note">Graduated 2019.</p>
-                            </div>
-                        </div>
-
-                        <div class="sidebar-block">
-                            <h2>Beyond code</h2>
-                            <div class="hobby-tags">
-                                <span>Painting</span><span>Hiking</span><span>Singing</span>
-                                <span>Photography</span><span>Reading</span><span>Group Travel</span>
-                                <span>Badminton</span><span>Sudoku</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Contact -->
-        <section id="contact" class="contact">
-            <div class="container">
-                <h2>Let's talk</h2>
-                <p class="contact-text">
-                    I'm looking for full time AI/ML Engineer roles, ideally working on problems that matter.
-                </p>
-                <div class="contact-links">
-                    <a href="mailto:ishivijayvergiya.de@gmail.com" class="contact-btn">
-                        <span class="contact-icon">✉</span>
-                        <span>Email me</span>
-                    </a>
-                    <a href="https://linkedin.com/in/ishi-vijayvergiya" target="_blank" rel="noopener" class="contact-btn">
-                        <span class="contact-icon">in</span>
-                        <span>LinkedIn</span>
-                    </a>
-                    <a href="https://github.com/Ishivijay" target="_blank" rel="noopener" class="contact-btn">
-                        <span class="contact-icon">&lt;/&gt;</span>
-                        <span>GitHub</span>
-                    </a>
-                </div>
+        <!-- ============ CONNECT ============ -->
+        <section id="connect" class="section connect">
+            <h2 class="reveal">Let's connect <span class="dash">—</span></h2>
+            <p class="reveal">Always up for chats about applied AI, research collabs, open source or the next hackathon.</p>
+            <div class="connect-links reveal">
+                <a href="mailto:ishivijayvergiya.de@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v12H3z M3 7l9 6 9-6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>Email</a>
+                <a href="https://linkedin.com/in/ishi-vijayvergiya" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h3v11H4z M5.5 4a1.8 1.8 0 1 1 0 3.6 1.8 1.8 0 0 1 0-3.6z M10 9h3v1.6c.6-1 1.8-1.8 3.4-1.8 2.8 0 3.6 1.8 3.6 4.4V20h-3v-6.2c0-1.4-.4-2.4-1.7-2.4-1.4 0-2.3 1-2.3 2.6V20h-3z" fill="currentColor"/></svg>LinkedIn</a>
+                <a href="https://github.com/Ishivijay" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a9.5 9.5 0 0 0-3 18.5c.5.1.7-.2.7-.5v-1.8c-2.7.6-3.3-1.2-3.3-1.2-.4-1.1-1.1-1.4-1.1-1.4-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.3 1.1 2.9.8.1-.6.3-1.1.6-1.3-2.1-.2-4.4-1.1-4.4-4.8 0-1.1.4-1.9 1-2.6-.1-.2-.4-1.2.1-2.6 0 0 .8-.3 2.6 1a9 9 0 0 1 4.8 0c1.8-1.3 2.6-1 2.6-1 .5 1.4.2 2.4.1 2.6.6.7 1 1.5 1 2.6 0 3.7-2.3 4.6-4.4 4.8.3.3.7.9.7 1.8v2.7c0 .3.2.6.7.5A9.5 9.5 0 0 0 12 2.5z" fill="currentColor"/></svg>GitHub</a>
             </div>
         </section>
     </main>
 
     <footer>
-        <div class="container">
-            <p class="copyright">Ishi Vijayvergiya · 2026</p>
-        </div>
+        <p>Ishi Vijayvergiya © 2026 · designed &amp; coded with care and cherry blossoms ✿</p>
     </footer>
 
+    <dialog class="lightbox" aria-label="Photo viewer">
+        <button class="lb-close" aria-label="Close">×</button>
+        <img alt="">
+        <p class="lb-cap"></p>
+    </dialog>
+
     <script>
-        const toggle = document.querySelector('.theme-toggle');
-        const prefersDark = window.matchMedia('(prefers-color-scheme: dark)');
+    (() => {
+        const root = document.documentElement;
+        const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
+        const pointer = { x: -9999, y: -9999, in: false };
+        addEventListener('pointermove', e => { pointer.x = e.clientX; pointer.y = e.clientY; pointer.in = true; });
 
-        function setTheme(dark) {
-            document.documentElement.dataset.theme = dark ? 'dark' : 'light';
-            localStorage.setItem('theme', dark ? 'dark' : 'light');
-        }
-
-        const saved = localStorage.getItem('theme');
-        setTheme(saved ? saved === 'dark' : prefersDark.matches);
-
-        toggle?.addEventListener('click', () => {
-            const dark = document.documentElement.dataset.theme === 'dark';
-            setTheme(!dark);
+        /* light / dark */
+        const syncRoom = () => document.querySelector('.scene-wrap').classList.toggle('night', root.dataset.theme === 'dark');
+        document.querySelector('.theme-toggle').addEventListener('click', () => {
+            const next = root.dataset.theme === 'dark' ? 'light' : 'dark';
+            root.dataset.theme = next;
+            try { localStorage.setItem('theme', next); } catch (e) {}
+            syncRoom();
         });
+        syncRoom();
 
-        document.querySelectorAll('a[href^="#"]').forEach(link => {
-            link.addEventListener('click', e => {
-                const href = link.getAttribute('href');
-                if (href && href.length > 1) {
-                    e.preventDefault();
-                    document.querySelector(href)?.scrollIntoView({ behavior: 'smooth' });
-                }
+        /* room: seasons, tooltips, lamp, cat eyes, parallax */
+        const wrap = document.querySelector('.scene-wrap');
+        const svg = wrap.querySelector('.scene');
+        const seasonBtns = [...document.querySelectorAll('.seasons button')];
+        seasonBtns.forEach(b => b.addEventListener('click', () => {
+            wrap.dataset.season = b.dataset.season;
+            seasonBtns.forEach(x => x.setAttribute('aria-checked', x === b));
+        }));
+        const tip = wrap.querySelector('.scene-tip');
+        const hots = [...svg.querySelectorAll('.hot')];
+        function showTip(el) {
+            tip.textContent = el.dataset.tip;
+            const b = el.getBoundingClientRect(), w = wrap.getBoundingClientRect();
+            tip.style.left = Math.max(120, Math.min(w.width - 120, b.left - w.left + b.width / 2)) + 'px';
+            tip.style.top = Math.max(56, b.top - w.top - 8) + 'px';
+            tip.classList.add('show');
+            hots.forEach(h => h.classList.toggle('active', h === el));
+            wrap.classList.add('touched');
+        }
+        function hideTip() { tip.classList.remove('show'); hots.forEach(h => h.classList.remove('active')); }
+        hots.forEach(h => {
+            h.addEventListener('pointerenter', () => showTip(h)); h.addEventListener('focus', () => showTip(h));
+            h.addEventListener('pointerleave', hideTip); h.addEventListener('blur', hideTip);
+            h.addEventListener('click', () => showTip(h));
+        });
+        const lamp = svg.querySelector('.lamp');
+        const lampFlip = () => { wrap.classList.toggle('night'); showTip(lamp); };
+        lamp.addEventListener('click', lampFlip);
+        lamp.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); lampFlip(); } });
+        const layers = [...svg.querySelectorAll('.layer')], pupils = [...svg.querySelectorAll('.pupil')];
+        let cur = { x: 0, y: 0 };
+        function roomFrame() {
+            const r = svg.getBoundingClientRect();
+            if (r.bottom < 0 || r.top > innerHeight) return;
+            const inside = pointer.in && pointer.x >= r.left && pointer.x <= r.right && pointer.y >= r.top && pointer.y <= r.bottom;
+            const nx = inside ? ((pointer.x - r.left) / r.width) * 2 - 1 : 0, ny = inside ? ((pointer.y - r.top) / r.height) * 2 - 1 : 0;
+            cur.x += (nx - cur.x) * .06; cur.y += (ny - cur.y) * .06;
+            layers.forEach(l => { const d = +l.dataset.depth; l.setAttribute('transform', `translate(${(cur.x * d).toFixed(2)} ${(cur.y * d * .6).toFixed(2)})`); });
+            const tx = pointer.in ? (pointer.x - r.left) * 1000 / r.width : 500, ty = pointer.in ? (pointer.y - r.top) * 560 / r.height : 420;
+            pupils.forEach(p => {
+                const cx = +p.dataset.cx, cy = +p.dataset.cy, dx = tx - (+p.dataset.off || 0) - cx, dy = ty - cy, len = Math.hypot(dx, dy) || 1, m = Math.min(2.4, len);
+                p.setAttribute('cx', (cx + dx / len * m).toFixed(2)); p.setAttribute('cy', (cy + dy / len * m * .8).toFixed(2));
+            });
+        }
+        (function loop() { if (!reduceMotion) roomFrame(); requestAnimationFrame(loop); })();
+
+        /* experience tabs */
+        const tabs = [...document.querySelectorAll('.j-tabs [role=tab]')];
+        function pick(t) {
+            tabs.forEach(x => { const on = x === t; x.setAttribute('aria-selected', on); x.tabIndex = on ? 0 : -1;
+                document.getElementById(x.getAttribute('aria-controls')).hidden = !on; });
+        }
+        tabs.forEach((t, k) => {
+            t.addEventListener('click', () => pick(t));
+            t.addEventListener('keydown', e => {
+                const d = { ArrowDown: 1, ArrowRight: 1, ArrowUp: -1, ArrowLeft: -1 }[e.key];
+                if (d) { e.preventDefault(); const n = tabs[(k + d + tabs.length) % tabs.length]; pick(n); n.focus(); }
             });
         });
+
+        /* flip cards */
+        document.querySelectorAll('.flip').forEach(c => {
+            c.addEventListener('click', e => { if (!e.target.closest('a')) c.classList.toggle('flipped'); });
+            c.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); c.classList.toggle('flipped'); } });
+        });
+
+        /* lightbox */
+        const lb = document.querySelector('.lightbox'), lbImg = lb.querySelector('img'), lbCap = lb.querySelector('.lb-cap');
+        function openLightbox(src, cap) { lbImg.src = src; lbImg.alt = cap; lbCap.textContent = cap; lb.showModal(); }
+        lb.querySelector('.lb-close').addEventListener('click', () => lb.close());
+        lb.addEventListener('click', e => { if (e.target === lb) lb.close(); });
+
+        /* draggable collage */
+        const board = document.querySelector('.board');
+        let z = 10;
+        board.querySelectorAll('.item').forEach(it => {
+            let sx, sy, ox, oy, moved = false, down = false;
+            it.addEventListener('pointerdown', e => {
+                down = true; moved = false; sx = e.clientX; sy = e.clientY; ox = it.offsetLeft; oy = it.offsetTop;
+                if (matchMedia('(max-width: 760px)').matches) return;
+                it.setPointerCapture(e.pointerId); it.classList.add('dragging'); it.style.zIndex = ++z;
+            });
+            it.addEventListener('pointermove', e => {
+                if (!it.classList.contains('dragging')) return;
+                const dx = e.clientX - sx, dy = e.clientY - sy;
+                if (Math.abs(dx) + Math.abs(dy) > 4) moved = true;
+                it.style.left = Math.max(0, Math.min(board.clientWidth - it.offsetWidth, ox + dx)) + 'px';
+                it.style.top = Math.max(0, Math.min(board.clientHeight - it.offsetHeight, oy + dy)) + 'px';
+                board.classList.add('touched');
+            });
+            it.addEventListener('pointerup', () => {
+                it.classList.remove('dragging');
+                const img = it.querySelector('img');
+                if (down && !moved && img) openLightbox(img.src, img.alt);
+                down = false;
+            });
+        });
+
+        /* cite */
+        const citeBtn = document.querySelector('.cite-btn'), bib = document.querySelector('.bibtex');
+        citeBtn.addEventListener('click', async () => {
+            bib.hidden = false;
+            try { await navigator.clipboard.writeText(bib.textContent); citeBtn.textContent = 'Copied ✓'; } catch (e) { citeBtn.textContent = 'BibTeX ↓'; }
+            setTimeout(() => { citeBtn.textContent = 'Cite ❝'; }, 2200);
+        });
+
+        /* reveal */
+        const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .12 });
+        document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+    })();
     </script>
 </body>
 </html>
